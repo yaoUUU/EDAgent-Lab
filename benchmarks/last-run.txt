@@ -1,0 +1,12 @@
+test_cli (test_exp001.Experiment.test_cli) ... ok
+test_delivery (test_exp001.Experiment.test_delivery) ... ok
+test_full_scan (test_exp001.Experiment.test_full_scan) ... ok
+test_join (test_exp001.Experiment.test_join) ... ok
+test_known_faults (test_exp001.Experiment.test_known_faults) ... ok
+test_non_fixture_grid (test_exp001.Experiment.test_non_fixture_grid) ... ok
+test_pdf_source_and_grid (test_exp001.Experiment.test_pdf_source_and_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 10.544s
+
+OK

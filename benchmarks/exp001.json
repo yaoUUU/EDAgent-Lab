@@ -1,0 +1,291 @@
+{
+  "3.0.1": {
+    "pages": 1,
+    "sha256": "918e7674bb5cc7f6eb811fdf16a86e6dd9d56340a5d1f19b2a81847144acec7f",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表3.0.1",
+          "rows": 27,
+          "cols": 8,
+          "frame": "A3:H27",
+          "breaks": []
+        }
+      ]
+    }
+  },
+  "5.0.5": {
+    "pages": 1,
+    "sha256": "47e30722cfdb8bcaefdec9cf8039c8e67c763beb02c3eea83c70cce8bb224d8a",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表5.0.5",
+          "rows": 28,
+          "cols": 12,
+          "frame": "A3:L28",
+          "breaks": [],
+          "blank_rows": [],
+          "cells": {
+            "A7": "验收项目应符合"
+          }
+        }
+      ]
+    }
+  },
+  "5.0.6": {
+    "pages": 1,
+    "sha256": "41f583516757f5fa5e46698d3ed66a0312ec5757ec968641f7e205ed7a9be535",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表5.0.6",
+          "rows": 28,
+          "cols": 9,
+          "frame": "A3:I28",
+          "breaks": [],
+          "cells": {
+            "F7": "施工单位检验结果",
+            "H7": "监理单位验收结论"
+          },
+          "merges": [
+            "F7:G7",
+            "H7:I7",
+            "F8:G8",
+            "H8:I8",
+            "F9:G9",
+            "H9:I9",
+            "F10:G10",
+            "H10:I10",
+            "F11:G11",
+            "H11:I11",
+            "F12:G12",
+            "H12:I12",
+            "F13:G13",
+            "H13:I13",
+            "F14:G14",
+            "H14:I14",
+            "F15:G15",
+            "H15:I15",
+            "F16:G16",
+            "H16:I16",
+            "F17:G17",
+            "H17:I17",
+            "F18:G18",
+            "H18:I18",
+            "F19:G19",
+            "H19:I19",
+            "F20:G20",
+            "H20:I20",
+            "F21:G21",
+            "H21:I21",
+            "F22:G22",
+            "H22:I22"
+          ]
+        }
+      ]
+    }
+  },
+  "5.0.7": {
+    "pages": 1,
+    "sha256": "4859b303fccf2d84c63ba2597a3b5ba019fd139c7c2b9203b35d02af3a76d49b",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表5.0.7",
+          "rows": 25,
+          "cols": 11,
+          "frame": "A3:K21",
+          "breaks": []
+        }
+      ]
+    }
+  },
+  "5.0.8-1": {
+    "pages": 1,
+    "sha256": "a6db001b6a9b85bd013cf199aa7d251769f1c63e65dcdfa9113fc0d19b4245f9",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表5.0.8-1",
+          "rows": 18,
+          "cols": 12,
+          "frame": "A3:L17",
+          "breaks": []
+        }
+      ]
+    }
+  },
+  "5.0.8-2": {
+    "pages": 3,
+    "sha256": "42727d58de833c6b2f73af2ed2195ab5c55737268e8bfc0bd9c22036fcd58447",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表5.0.8-2",
+          "rows": 23,
+          "cols": 9,
+          "frame": "A3:I23",
+          "breaks": [],
+          "headers": [
+            "工程名称",
+            "施工单位",
+            "序号",
+            "资料名称",
+            "份数",
+            "监理单位"
+          ],
+          "blank_rows": []
+        },
+        {
+          "name": "表5.0.8-2(续1)",
+          "rows": 29,
+          "cols": 9,
+          "frame": "A2:I29",
+          "breaks": [],
+          "headers": [
+            "工程名称",
+            "施工单位",
+            "序号",
+            "资料名称",
+            "份数",
+            "监理单位"
+          ],
+          "blank_rows": [],
+          "cells": {
+            "A1": "表 5.0.8-2  单位工程质量控制资料核查记录（续）"
+          }
+        },
+        {
+          "name": "表5.0.8-2(续2)",
+          "rows": 26,
+          "cols": 10,
+          "frame": "A2:J26",
+          "breaks": [],
+          "headers": [
+            "工程名称",
+            "施工单位",
+            "序号",
+            "资料名称",
+            "份数",
+            "监理单位"
+          ],
+          "blank_rows": [
+            24
+          ],
+          "cells": {
+            "A1": "表 5.0.8-2  单位工程质量控制资料核查记录（续）"
+          }
+        }
+      ]
+    }
+  },
+  "5.0.8-3": {
+    "pages": 2,
+    "sha256": "1c0b7f20818ae8aab366bf0e5b4c53a13108e3ec8570a523e553365e50e4079f",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表5.0.8-3",
+          "rows": 49,
+          "cols": 10,
+          "frame": "A3:J49",
+          "breaks": [
+            31
+          ],
+          "merges": [
+            "B32:C38"
+          ],
+          "cells": {
+            "B32": "建\n筑\n电\n气",
+            "A38": "7",
+            "D38": "接地故障回路阻抗测试记录"
+          }
+        }
+      ]
+    }
+  },
+  "5.0.8-4": {
+    "pages": 1,
+    "sha256": "d2e2dad717e5cb27b819b454c172a2e73d893a1dc156eb3ab9147b27028d024d",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表5.0.8-4",
+          "rows": 36,
+          "cols": 9,
+          "frame": "A3:I36",
+          "breaks": [],
+          "blank_rows": []
+        }
+      ]
+    }
+  },
+  "5.0.9-1": {
+    "pages": 1,
+    "sha256": "58b66af331857e0ab7acf6e60a90595cdf81373fc5b9670497419df6b7ee9419",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表5.0.9-1",
+          "rows": 10,
+          "cols": 6,
+          "frame": "A3:F10",
+          "breaks": []
+        }
+      ]
+    }
+  },
+  "5.0.9-2": {
+    "pages": 1,
+    "sha256": "f3367038bc1664be3ff5b429d45001fe03a7c7faa31a37776b30ce5d664b7549",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表5.0.9-2",
+          "rows": 20,
+          "cols": 7,
+          "frame": "A3:G20",
+          "breaks": []
+        }
+      ]
+    }
+  },
+  "5.0.9-3": {
+    "pages": 1,
+    "sha256": "c120060ae1dd26d3aedc56b2d55b0388652cbb083a881addb5dc3b37aaeb4fee",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表5.0.9-3",
+          "rows": 9,
+          "cols": 2,
+          "frame": "A3:B9",
+          "breaks": [],
+          "min_height": 10,
+          "cells": {
+            "A3": "粘贴处",
+            "A4": "图名",
+            "A5": "粘贴处",
+            "A6": "图名"
+          }
+        }
+      ]
+    }
+  },
+  "5.0.10": {
+    "pages": 1,
+    "sha256": "28f0c084c86a38370e6176bf95d7844624fd1c43d83d3a2591530890d5ced54a",
+    "rules": {
+      "sheets": [
+        {
+          "name": "表5.0.10",
+          "rows": 19,
+          "cols": 4,
+          "frame": "A3:D19",
+          "breaks": []
+        }
+      ]
+    }
+  }
+}
