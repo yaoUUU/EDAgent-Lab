@@ -1,0 +1,28 @@
+{
+  "sha256": "c120060ae1dd26d3aedc56b2d55b0388652cbb083a881addb5dc3b37aaeb4fee",
+  "sheets": {
+    "表5.0.9-3": {
+      "fields": [
+        {
+          "ref": "B4",
+          "role": "图名",
+          "sample": "基础验槽照片",
+          "target": 27,
+          "priority": 1
+        },
+        {
+          "ref": "B6",
+          "role": "图名",
+          "sample": "基础验槽照片",
+          "target": 27,
+          "priority": 1
+        }
+      ],
+      "budgets": [
+        0
+      ],
+      "step": 0.75,
+      "tolerance": 0.8
+    }
+  }
+}

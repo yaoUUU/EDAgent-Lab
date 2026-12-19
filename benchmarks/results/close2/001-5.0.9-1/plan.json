@@ -1,0 +1,24 @@
+{
+  "sha256": "58b66af331857e0ab7acf6e60a90595cdf81373fc5b9670497419df6b7ee9419",
+  "sheets": [
+    {
+      "name": "表5.0.9-1",
+      "samples": {
+        "B4": "二区基础"
+      },
+      "fields": [
+        {
+          "ref": "B4",
+          "role": "复核部位",
+          "start": 4,
+          "end": 4,
+          "old": 334.9,
+          "target": 27,
+          "new": 334.9,
+          "review": false
+        }
+      ],
+      "changes": {}
+    }
+  ]
+}

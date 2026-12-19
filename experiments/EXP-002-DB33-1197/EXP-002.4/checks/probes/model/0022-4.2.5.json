@@ -1,0 +1,1604 @@
+{
+  "version": 1,
+  "sheets": [
+    {
+      "X": [
+        103.49600000000001,
+        125.78,
+        143.77999999999997,
+        175.172,
+        222.890005,
+        225.29,
+        289.40916999999996,
+        316.030005,
+        354.4703366666667,
+        390.190005,
+        421.73140300000006,
+        465.01999500000005,
+        485.332003,
+        529.6237500000001
+      ],
+      "Y": [
+        0,
+        24.0,
+        42.0,
+        69.85,
+        101.44999999999999,
+        132.14999999999998,
+        164.04999999999998,
+        187.89999999999998,
+        216.79999999999998,
+        245.6,
+        267.0,
+        288.3,
+        309.7,
+        331.0,
+        352.5,
+        373.8,
+        437.0,
+        454.2,
+        512.65,
+        529.25
+      ],
+      "layout": [
+        {
+          "i": 0,
+          "p": 13,
+          "j": 0,
+          "q": 1,
+          "s": "表4.2.5  素土、灰土地基检验批质量验收检查用表",
+          "align": "center",
+          "size": 10.5,
+          "bold": false,
+          "edges": {},
+          "page": 19,
+          "font": "黑体"
+        },
+        {
+          "i": 0,
+          "p": 13,
+          "j": 1,
+          "q": 2,
+          "s": "编号：010101□□□",
+          "align": "right",
+          "size": 10.0,
+          "bold": false,
+          "edges": {},
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "p": 3,
+          "j": 2,
+          "q": 3,
+          "s": "单位（子单位）\n工程名称",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "medium",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "p": 3,
+          "j": 3,
+          "q": 4,
+          "s": "施工单位",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "p": 3,
+          "j": 4,
+          "q": 5,
+          "s": "分包单位",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "p": 3,
+          "j": 5,
+          "q": 6,
+          "s": "施工依据",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "p": 5,
+          "j": 6,
+          "q": 7,
+          "s": "验收项目",
+          "align": "right",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "p": 7,
+          "j": 6,
+          "q": 7,
+          "s": "1  设计要求\n2  规范规定",
+          "align": "left",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "p": 1,
+          "j": 7,
+          "q": 10,
+          "s": "主\n控\n项\n目",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "p": 1,
+          "j": 10,
+          "q": 15,
+          "s": "一\n般\n项\n目",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "p": 3,
+          "j": 15,
+          "q": 17,
+          "s": "施工单位\n检查结果",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "p": 3,
+          "j": 17,
+          "q": 19,
+          "s": "监理单位\n（建设单位）\n验收结论",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "medium"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "p": 2,
+          "j": 7,
+          "q": 8,
+          "s": "1",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "p": 2,
+          "j": 8,
+          "q": 9,
+          "s": "2",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "p": 2,
+          "j": 9,
+          "q": 10,
+          "s": "3",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "p": 2,
+          "j": 10,
+          "q": 11,
+          "s": "1",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "p": 2,
+          "j": 11,
+          "q": 12,
+          "s": "2",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "p": 2,
+          "j": 12,
+          "q": 13,
+          "s": "3",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "p": 2,
+          "j": 13,
+          "q": 14,
+          "s": "4",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "p": 2,
+          "j": 14,
+          "q": 15,
+          "s": "5",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "p": 4,
+          "j": 7,
+          "q": 8,
+          "s": "地基承载力",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "p": 4,
+          "j": 8,
+          "q": 9,
+          "s": "配合比",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "p": 4,
+          "j": 9,
+          "q": 10,
+          "s": "压实系数",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "p": 4,
+          "j": 10,
+          "q": 11,
+          "s": "石灰粒径",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "p": 4,
+          "j": 11,
+          "q": 12,
+          "s": "土料有机质含量",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "p": 4,
+          "j": 12,
+          "q": 13,
+          "s": "土颗粒粒径",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "p": 4,
+          "j": 13,
+          "q": 14,
+          "s": "含水量",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "p": 4,
+          "j": 14,
+          "q": 15,
+          "s": "分层厚度",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "p": 6,
+          "j": 2,
+          "q": 3,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "medium",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "p": 6,
+          "j": 3,
+          "q": 4,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "p": 6,
+          "j": 4,
+          "q": 5,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "p": 6,
+          "j": 5,
+          "q": 6,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "p": 13,
+          "j": 15,
+          "q": 16,
+          "s": "专业工长或施工员：\n项目专业质量检查员：",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin"
+          },
+          "page": 19,
+          "vertical": "bottom",
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "p": 13,
+          "j": 16,
+          "q": 17,
+          "s": "年    月    日",
+          "align": "right",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "p": 13,
+          "j": 17,
+          "q": 18,
+          "s": "专业监理工程师或建设单位专业工程师：",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin"
+          },
+          "page": 19,
+          "vertical": "bottom",
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "p": 13,
+          "j": 18,
+          "q": 19,
+          "s": "年    月    日",
+          "align": "right",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "B": "medium"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "p": 7,
+          "j": 7,
+          "q": 8,
+          "s": "≥设计值（  ）",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "color": "#C00000",
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "p": 7,
+          "j": 8,
+          "q": 9,
+          "s": "设计值（  ）",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "p": 7,
+          "j": 9,
+          "q": 10,
+          "s": "≥设计值（  ）",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "color": "#C00000",
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "p": 7,
+          "j": 10,
+          "q": 11,
+          "s": "≤5mm",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "p": 7,
+          "j": 11,
+          "q": 12,
+          "s": "≤5%",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "p": 7,
+          "j": 12,
+          "q": 13,
+          "s": "≤15mm",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "p": 7,
+          "j": 13,
+          "q": 14,
+          "s": "最优含水量±2%",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "p": 7,
+          "j": 14,
+          "q": 15,
+          "s": "±50mm",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 6,
+          "p": 8,
+          "j": 2,
+          "q": 3,
+          "s": "分部（子分部）\n工程名称",
+          "align": "center",
+          "size": 8.5,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "medium",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 6,
+          "p": 8,
+          "j": 3,
+          "q": 4,
+          "s": "项目负责人",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 6,
+          "p": 8,
+          "j": 4,
+          "q": 5,
+          "s": "分包单位项目\n负责人",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 6,
+          "p": 8,
+          "j": 5,
+          "q": 6,
+          "s": "验收依据",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "p": 9,
+          "j": 6,
+          "q": 7,
+          "s": "最小／实际\n抽样数量",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "p": 9,
+          "j": 7,
+          "q": 8,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "p": 9,
+          "j": 8,
+          "q": 9,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "p": 9,
+          "j": 9,
+          "q": 10,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "p": 9,
+          "j": 10,
+          "q": 11,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "p": 9,
+          "j": 11,
+          "q": 12,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "p": 9,
+          "j": 12,
+          "q": 13,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "p": 9,
+          "j": 13,
+          "q": 14,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "p": 9,
+          "j": 14,
+          "q": 15,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 8,
+          "p": 10,
+          "j": 2,
+          "q": 3,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "medium",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 8,
+          "p": 10,
+          "j": 3,
+          "q": 4,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 8,
+          "p": 10,
+          "j": 4,
+          "q": 5,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 8,
+          "p": 13,
+          "j": 5,
+          "q": 6,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 9,
+          "p": 11,
+          "j": 6,
+          "q": 7,
+          "s": "检查记录",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 9,
+          "p": 11,
+          "j": 7,
+          "q": 8,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 9,
+          "p": 11,
+          "j": 8,
+          "q": 9,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 9,
+          "p": 11,
+          "j": 9,
+          "q": 10,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 9,
+          "p": 11,
+          "j": 10,
+          "q": 11,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 9,
+          "p": 11,
+          "j": 11,
+          "q": 12,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 9,
+          "p": 11,
+          "j": 12,
+          "q": 13,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 9,
+          "p": 11,
+          "j": 13,
+          "q": 14,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 9,
+          "p": 11,
+          "j": 14,
+          "q": 15,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 10,
+          "p": 12,
+          "j": 2,
+          "q": 3,
+          "s": "分项工程\n名称",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "medium",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 10,
+          "p": 12,
+          "j": 3,
+          "q": 4,
+          "s": "检验批容量",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 10,
+          "p": 12,
+          "j": 4,
+          "q": 5,
+          "s": "检验批部位",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 11,
+          "p": 13,
+          "j": 6,
+          "q": 7,
+          "s": "检查\n结果",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 11,
+          "p": 13,
+          "j": 7,
+          "q": 8,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 11,
+          "p": 13,
+          "j": 8,
+          "q": 9,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 11,
+          "p": 13,
+          "j": 9,
+          "q": 10,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 11,
+          "p": 13,
+          "j": 10,
+          "q": 11,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 11,
+          "p": 13,
+          "j": 11,
+          "q": 12,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 11,
+          "p": 13,
+          "j": 12,
+          "q": 13,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 11,
+          "p": 13,
+          "j": 13,
+          "q": 14,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 11,
+          "p": 13,
+          "j": 14,
+          "q": 15,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 12,
+          "p": 13,
+          "j": 2,
+          "q": 3,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "medium",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 12,
+          "p": 13,
+          "j": 3,
+          "q": 4,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        },
+        {
+          "i": 12,
+          "p": 13,
+          "j": 4,
+          "q": 5,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "bold": false,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "page": 19,
+          "font": "宋体"
+        }
+      ],
+      "breaks": [],
+      "offsets": [
+        0
+      ],
+      "frame": [
+        2,
+        19
+      ],
+      "zoom": 98,
+      "name": "表4.2.5",
+      "offset": 0,
+      "ref": "表4.2.5  素土、灰土地基检验批质量验收检查用表编号：010101□□□单位（子单位）工程名称分部（子分部）工程名称分项工程名称施工单位项目负责人检验批容量分包单位分包单位项目负责人检验批部位施工依据验收依据验收项目1设计要求2规范规定最小／实际抽样数量检查记录检查结果主控项目1地基承载力≥设计值（）2配合比设计值（）3压实系数≥设计值（）一般项目1石灰粒径≤5mm2土料有机质含量≤5%3土颗粒粒径≤15mm4含水量最优含水量±2%5分层厚度±50mm施工单位检查结果专业工长或施工员：项目专业质量检查员：年月日监理单位（建设单位）验收结论专业监理工程师或建设单位专业工程师：年月日",
+      "column_widths": [
+        3.6875,
+        3.0,
+        5.25,
+        7.9375,
+        0.4375,
+        10.6875,
+        4.4375,
+        6.375,
+        6.0,
+        5.25,
+        7.1875,
+        3.375,
+        7.375
+      ],
+      "print": {
+        "paper": "A4",
+        "orientation": "portrait",
+        "scale": 98,
+        "center_horizontal": true,
+        "margins_pt": {
+          "left": 60,
+          "right": 60,
+          "top": 72,
+          "bottom": 60
+        }
+      }
+    }
+  ]
+}

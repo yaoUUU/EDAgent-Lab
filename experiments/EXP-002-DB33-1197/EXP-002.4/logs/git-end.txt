@@ -1,0 +1,32 @@
+## main...origin/main
+ M .agents/skills/engineering-form-inventory/SKILL.md
+ M .agents/skills/engineering-template-review/SKILL.md
+ M .agents/skills/engineering-template-review/agents/openai.yaml
+ M benchmarks/README.md
+ M docs/capability-inventory.md
+ M experience/lessons-learned.md
+ M experience/pending-rules.md
+ M tools/README.md
+ M tools/forms.py
+ M tools/layout.py
+?? .agents/skills/engineering-template-build/
+?? benchmarks/exp0022/
+?? benchmarks/exp0023/
+?? benchmarks/replay.py
+?? benchmarks/results/
+?? benchmarks/test_exp0023.py
+?? benchmarks/test_space.py
+?? benchmarks/test_template_tools.py
+?? benchmarks/verify_prints.py
+?? docs/agent-tool-responsibility.md
+?? docs/domain-knowledge.md
+?? docs/migration-to-edagent.md
+?? docs/skill-catalog.md
+?? docs/technical-debt.md
+?? docs/template-data-model.md
+?? docs/tool-catalog.md
+?? experiments/EXP-002-DB33-1197/
+?? tools/clearance.py
+?? tools/render-static.ps1
+?? tools/space.py
+?? tools/xlsx.py

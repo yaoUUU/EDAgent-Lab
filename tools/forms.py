@@ -12,11 +12,13 @@ def digest(path):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
-def pdf_info(path, page=None, sha256=None):
+def pdf_info(path, page=None, sha256=None, details=False):
     import pdfplumber
     fingerprint = digest(path)
     if sha256 and sha256.lower() != fingerprint:
         raise ValueError("SHA-256 mismatch")
+    if details and page is None:
+        raise ValueError("Details require a single physical page")
     pages = []
     with pdfplumber.open(path) as pdf:
         total = len(pdf.pages)
@@ -36,8 +38,18 @@ def pdf_info(path, page=None, sha256=None):
                                 cells.append(dict(box=box, text=value or ""))
                     item["cells"] = cells
                 tables.append(item)
-            pages.append(dict(page=i, size=[p.width, p.height], text=text,
-                              has_text=bool(text.strip()), edges=len(p.edges), tables=tables))
+            record = dict(page=i, size=[p.width, p.height], text=text,
+                          has_text=bool(text.strip()), edges=len(p.edges), tables=tables)
+            if details:
+                def box(item):
+                    return [item[key] for key in ("x0", "top", "x1", "bottom")]
+                record["glyphs"] = [
+                    dict(box=box(c), text=c["text"], size=c["size"], font=c["fontname"],
+                         color=c.get("non_stroking_color"), color_space=c.get("ncs"))
+                    for c in p.chars]
+                record["edge_boxes"] = [dict(box=box(e), orientation=e["orientation"]) for e in p.edges]
+                record["image_boxes"] = [box(img) for img in p.images]
+            pages.append(record)
             p.close()
     return dict(sha256=fingerprint, total=total, pages=pages)
 
@@ -147,16 +159,41 @@ def check(book, rules):
     return dict(ok=not errors, errors=errors, sha256=book["sha256"])
 
 
-def print_check(book, path, expected_pages=None):
+def print_check(book, path, expected_pages=None, reference=None, strict_breaks=False):
     import pdfplumber
     source = Counter(norm("".join(v for s in book["sheets"] for v in s["values"].values())))
     with pdfplumber.open(path) as f:
         pages = [norm(p.extract_text() or "") for p in f.pages]
     actual = Counter("".join(pages))
-    return dict(ok=bool(source) and all(pages) and source==actual and
+    result = dict(ok=bool(source) and all(pages) and source==actual and
                 (expected_pages is None or len(pages)==expected_pages),
                 pages=len(pages), missing=dict(source-actual), extra=dict(actual-source),
                 xlsx_sha256=book["sha256"], pdf_sha256=digest(path))
+    if strict_breaks:
+        from openpyxl.utils.cell import coordinate_from_string
+        expected = []
+        for sheet in book["sheets"]:
+            cuts = [0, *sheet["breaks"], sheet["rows"]]
+            for lo, hi in zip(cuts, cuts[1:]):
+                expected.append(Counter(norm("".join(v for cell, v in sheet["values"].items()
+                    if lo < coordinate_from_string(cell)[1] <= hi))))
+        result["page_text"] = expected == list(map(Counter, pages))
+        result["ok"] &= result["page_text"]
+    if reference is not None:
+        import pypdfium2 as pdf
+        with pdf.PdfDocument(reference) as baseline, pdf.PdfDocument(path) as current:
+            different = []
+            for i in range(max(len(baseline), len(current))):
+                if i >= min(len(baseline), len(current)):
+                    different.append(i + 1)
+                    continue
+                a, b = baseline[i], current[i]
+                if (a.get_size() != b.get_size() or
+                        a.render(scale=2).to_pil().tobytes() != b.render(scale=2).to_pil().tobytes()):
+                    different.append(i + 1)
+        result["different_pages"] = different
+        result["ok"] &= not different
+    return result
 
 
 def compare(files, dest):
@@ -181,48 +218,92 @@ def compare(files, dest):
     return dict(image=str(dest),pages=[i for _,i in files],scale=2)
 
 
+def render_page(path, page, dest, box=None, scale=2):
+    from math import isfinite
+    import pypdfium2 as pdf
+    if type(page) is not int or not isfinite(scale) or not 0 < scale <= 8:
+        raise ValueError("Expected a physical page and scale in (0, 8]")
+    with pdf.PdfDocument(path) as doc:
+        if not 1 <= page <= len(doc):
+            raise ValueError("Page out of bounds")
+        pg = doc[page-1]
+        try:
+            w, h = pg.get_size()
+            l, t, r, b = box if box is not None else (0, 0, w, h)
+            if not (0 <= l < r <= w and 0 <= t < b <= h):
+                raise ValueError("Crop outside page")
+            if (r-l)*(b-t)*scale**2 > 25_000_000:
+                raise ValueError("Image too large")
+            png = pg.render(scale=scale, crop=(l, h-b, w-r, t)).to_pil()
+            with Path(dest).open("xb") as stream:
+                png.save(stream, format="PNG")
+            return dict(image=str(dest), page=page, box=[l, t, r, b], scale=scale, pixels=list(png.size))
+        finally:
+            pg.close()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="cmd",required=True)
-    for name in ("scan","grid","inspect","check","print-check","join","compare"):
+    for name in ("scan","grid","fragment","render","inspect","check","print-check","join","compare"):
         p = sub.add_parser(name)
         p.add_argument("input",type=Path)
         p.add_argument("-o","--output",type=Path,help="new UTF-8 JSON file")
         if name in ("scan","grid"):
             p.add_argument("--sha256")
-        if name=="join":
+        if name in ("join","fragment"):
             p.add_argument("--tolerance",type=float,default=0)
+        if name=="join":
             p.add_argument("--breaks",action="store_true")
             p.add_argument("--outline",action="store_true")
+        if name=="fragment":
+            p.add_argument("--table",type=int,required=True)
+        if name=="render":
+            p.add_argument("--page",type=int,required=True)
+            p.add_argument("--box",type=float,nargs=4)
+            p.add_argument("--scale",type=float,default=2)
+            p.add_argument("--png",type=Path,required=True)
         if name=="compare":
             p.add_argument("right",type=Path)
             p.add_argument("--pages",nargs=2,type=int,required=True)
             p.add_argument("--png",type=Path,required=True)
         if name=="grid":
             p.add_argument("--page",type=int,required=True)
+            p.add_argument("--details",action="store_true")
         if name=="check":
             p.add_argument("rules",type=Path)
         if name=="print-check":
             p.add_argument("pdf",type=Path)
             p.add_argument("--pages",type=int)
+            p.add_argument("--reference",type=Path)
+            p.add_argument("--strict-breaks",action="store_true")
     a = parser.parse_args()
     try:
-        if a.cmd=="join":
+        if a.cmd in ("join","fragment"):
             if __package__:
-                from .layout import join
+                from . import layout
             else:
-                from layout import join
-            result=join(json.loads(a.input.read_text(encoding="utf-8-sig")),a.tolerance,a.breaks,a.outline)
+                import layout
+            source=json.loads(a.input.read_text(encoding="utf-8-sig"))
+            if a.cmd=="join":
+                result=layout.join(source,a.tolerance,a.breaks,a.outline)
+            else:
+                pages=source["pages"]
+                if len(pages)!=1:
+                    raise ValueError("Fragment requires a single-page grid document")
+                result=layout.fragment(pages[0],a.table,a.tolerance)
+        elif a.cmd=="render":
+            result=render_page(a.input,a.page,a.png,a.box,a.scale)
         elif a.cmd=="compare":
             result=compare(list(zip([a.input,a.right],a.pages)),a.png)
         elif a.cmd in ("scan","grid"):
-            result = pdf_info(a.input,getattr(a,"page",None),a.sha256)
+            result = pdf_info(a.input,getattr(a,"page",None),a.sha256,getattr(a,"details",False))
         else:
             result = inspect_book(a.input)
             if a.cmd=="check":
                 result = check(result,json.loads(a.rules.read_text(encoding="utf-8-sig")))
             elif a.cmd=="print-check":
-                result = print_check(result,a.pdf,a.pages)
+                result = print_check(result,a.pdf,a.pages,a.reference,a.strict_breaks)
         data = json.dumps(result,ensure_ascii=False,indent=2)
         if a.output:
             with a.output.open("x",encoding="utf8") as out:

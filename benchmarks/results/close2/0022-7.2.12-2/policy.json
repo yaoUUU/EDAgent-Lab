@@ -1,0 +1,366 @@
+{
+  "sha256": "7177b274546dfd8dd55831aaa678d19f36e98fae444a07c4ff72931b5424f29f",
+  "sheets": {
+    "表7.2.12-2": {
+      "fields": [
+        {
+          "ref": "D3",
+          "role": "单位（子单位）工程名称",
+          "target": 27,
+          "sample": "滨江科创园一期综合楼",
+          "priority": 1,
+          "existing": ""
+        },
+        {
+          "ref": "D4",
+          "role": "施工单位",
+          "target": 29,
+          "sample": "浙江海澜城市建设工程集团有限公司",
+          "priority": 0,
+          "existing": ""
+        },
+        {
+          "ref": "D6",
+          "role": "施工依据",
+          "target": 18,
+          "sample": "专项施工方案",
+          "priority": 3,
+          "existing": ""
+        },
+        {
+          "ref": "E19",
+          "role": "施工检查及签字",
+          "target": 42,
+          "sample": "检查结果符合要求\n专业工长或施工员：陈峰\n项目专业质量检查员：王宁",
+          "priority": 1,
+          "existing": "专业工长或施工员：\n项目专业质量检查员："
+        },
+        {
+          "ref": "E20",
+          "role": "日期",
+          "target": 17,
+          "sample": "2026 年  6 月  8 日",
+          "priority": 4,
+          "existing": "年    月    日"
+        },
+        {
+          "ref": "E21",
+          "role": "监理验收结论及签字",
+          "target": 29,
+          "sample": "同意验收\n专业监理工程师或建设单位专业工程师：周晨",
+          "priority": 1,
+          "existing": "专业监理工程师或建设单位专业工程师："
+        },
+        {
+          "ref": "E22",
+          "role": "日期",
+          "target": 17,
+          "sample": "2026 年  6 月  8 日",
+          "priority": 4,
+          "existing": "年    月    日"
+        },
+        {
+          "ref": "J4",
+          "role": "项目负责人",
+          "target": 17,
+          "sample": "李明",
+          "priority": 2,
+          "existing": ""
+        },
+        {
+          "ref": "J6",
+          "role": "验收依据",
+          "target": 18,
+          "sample": "设计文件及验收标准",
+          "priority": 3,
+          "existing": ""
+        },
+        {
+          "ref": "N4",
+          "role": "检验批容量",
+          "target": 18,
+          "sample": "30处",
+          "priority": 2,
+          "existing": ""
+        },
+        {
+          "ref": "N5",
+          "role": "检验批部位",
+          "target": 21,
+          "sample": "二区基础",
+          "priority": 2,
+          "existing": ""
+        },
+        {
+          "ref": "I8",
+          "role": "抽样数量",
+          "target": 17,
+          "sample": "3/3",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "K8",
+          "role": "实测及检查记录",
+          "target": 29,
+          "sample": "52、53、51 kg\n现场复核",
+          "priority": 1,
+          "existing": ""
+        },
+        {
+          "ref": "M8",
+          "role": "检查结果",
+          "target": 18,
+          "sample": "合格",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "I9",
+          "role": "抽样数量",
+          "target": 17,
+          "sample": "3/3",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "K9",
+          "role": "检查记录",
+          "target": 29,
+          "sample": "复核记录\n符合要求",
+          "priority": 1,
+          "existing": ""
+        },
+        {
+          "ref": "M9",
+          "role": "检查结果",
+          "target": 18,
+          "sample": "合格",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "I10",
+          "role": "抽样数量",
+          "target": 17,
+          "sample": "3/3",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "K10",
+          "role": "检查记录",
+          "target": 19.5,
+          "sample": "已复核",
+          "priority": 3,
+          "existing": ""
+        },
+        {
+          "ref": "M10",
+          "role": "检查结果",
+          "target": 18,
+          "sample": "合格",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "I11",
+          "role": "抽样数量",
+          "target": 17,
+          "sample": "3/3",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "K11",
+          "role": "检查记录",
+          "target": 19.5,
+          "sample": "已复核",
+          "priority": 3,
+          "existing": ""
+        },
+        {
+          "ref": "M11",
+          "role": "检查结果",
+          "target": 18,
+          "sample": "合格",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "I12",
+          "role": "抽样数量",
+          "target": 17,
+          "sample": "3/3",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "K12",
+          "role": "检查记录",
+          "target": 19.5,
+          "sample": "已复核",
+          "priority": 3,
+          "existing": ""
+        },
+        {
+          "ref": "M12",
+          "role": "检查结果",
+          "target": 18,
+          "sample": "合格",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "I13",
+          "role": "抽样数量",
+          "target": 17,
+          "sample": "3/3",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "K13",
+          "role": "检查记录",
+          "target": 19.5,
+          "sample": "已复核",
+          "priority": 3,
+          "existing": ""
+        },
+        {
+          "ref": "M13",
+          "role": "检查结果",
+          "target": 18,
+          "sample": "合格",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "I14",
+          "role": "抽样数量",
+          "target": 17,
+          "sample": "3/3",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "K14",
+          "role": "检查记录",
+          "target": 19.5,
+          "sample": "已复核",
+          "priority": 3,
+          "existing": ""
+        },
+        {
+          "ref": "M14",
+          "role": "检查结果",
+          "target": 18,
+          "sample": "合格",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "I15",
+          "role": "抽样数量",
+          "target": 17,
+          "sample": "3/3",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "K15",
+          "role": "检查记录",
+          "target": 19.5,
+          "sample": "已复核",
+          "priority": 3,
+          "existing": ""
+        },
+        {
+          "ref": "M15",
+          "role": "检查结果",
+          "target": 18,
+          "sample": "合格",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "I16",
+          "role": "抽样数量",
+          "target": 17,
+          "sample": "3/3",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "K16",
+          "role": "检查记录",
+          "target": 19.5,
+          "sample": "已复核",
+          "priority": 3,
+          "existing": ""
+        },
+        {
+          "ref": "M16",
+          "role": "检查结果",
+          "target": 18,
+          "sample": "合格",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "I17",
+          "role": "抽样数量",
+          "target": 17,
+          "sample": "3/3",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "K17",
+          "role": "检查记录",
+          "target": 19.5,
+          "sample": "已复核",
+          "priority": 3,
+          "existing": ""
+        },
+        {
+          "ref": "M17",
+          "role": "检查结果",
+          "target": 18,
+          "sample": "合格",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "I18",
+          "role": "抽样数量",
+          "target": 17,
+          "sample": "3/3",
+          "priority": 4,
+          "existing": ""
+        },
+        {
+          "ref": "K18",
+          "role": "检查记录",
+          "target": 19.5,
+          "sample": "已复核",
+          "priority": 3,
+          "existing": ""
+        },
+        {
+          "ref": "M18",
+          "role": "检查结果",
+          "target": 18,
+          "sample": "合格",
+          "priority": 4,
+          "existing": ""
+        }
+      ],
+      "budgets": [
+        64.61775
+      ],
+      "step": 0.75,
+      "tolerance": 0.8
+    }
+  }
+}

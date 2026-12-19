@@ -1,0 +1,24 @@
+Inspect result written to file: improved/base/4.2.5.xlsx.inspect.ndjson
+4.2.5 {"kind":"sheet","id":"ws/lxgokv","name":"表4.2.5","index":0,"range":"A1:L19","address":"A1:L19"}
+Inspect result written to file: improved/base/4.3.5.xlsx.inspect.ndjson
+4.3.5 {"kind":"sheet","id":"ws/yetvv5","name":"表4.3.5","index":0,"range":"A1:M18","address":"A1:M18"}
+Inspect result written to file: improved/base/4.6.5.xlsx.inspect.ndjson
+4.6.5 {"kind":"sheet","id":"ws/epor7d","name":"表4.6.5","index":0,"range":"A1:M24","address":"A1:M24"}
+Inspect result written to file: improved/base/4.10.5.xlsx.inspect.ndjson
+4.10.5 {"kind":"sheet","id":"ws/2s6fj9","name":"表4.10.5","index":0,"range":"A1:L27","address":"A1:L27"}
+Inspect result written to file: improved/base/5.2.5.xlsx.inspect.ndjson
+5.2.5 {"kind":"sheet","id":"ws/10pnjo","name":"表5.2.5","index":0,"range":"A1:N30","address":"A1:N30"}
+Inspect result written to file: improved/base/5.11.5.xlsx.inspect.ndjson
+5.11.5 {"kind":"sheet","id":"ws/3mzbfw","name":"表5.11.5","index":0,"range":"A1:S36","address":"A1:S36"}
+Inspect result written to file: improved/base/5.13.5.xlsx.inspect.ndjson
+5.13.5 {"kind":"sheet","id":"ws/qs2v3v","name":"表5.13.5","index":0,"range":"A1:P36","address":"A1:P36"}
+Inspect result written to file: improved/base/6.2.6-1.xlsx.inspect.ndjson
+6.2.6-1 {"kind":"sheet","id":"ws/upsunp","name":"表6.2.6-1","index":0,"range":"A1:M21","address":"A1:M21"}
+Inspect result written to file: improved/base/7.2.12-2.xlsx.inspect.ndjson
+7.2.12-2 {"kind":"sheet","id":"ws/og7woy","name":"表7.2.12-2","index":0,"range":"A1:M22","address":"A1:M22"}
+Inspect result written to file: improved/base/8.2.16-1.xlsx.inspect.ndjson
+8.2.16-1 {"kind":"sheet","id":"ws/67n1hs","name":"表8.2.16-1","index":0,"range":"A1:M19","address":"A1:M19"}
+Inspect result written to file: improved/base/9.2.6-2.xlsx.inspect.ndjson
+9.2.6-2 {"kind":"sheet","id":"ws/qpe35c","name":"表9.2.6-2","index":0,"range":"A1:L16","address":"A1:L16"}
+Inspect result written to file: improved/base/10.2.6.xlsx.inspect.ndjson
+10.2.6 {"kind":"sheet","id":"ws/qo9b2i","name":"表10.2.6","index":0,"range":"A1:L25","address":"A1:L25"}

@@ -1,0 +1,19 @@
+{
+  "count": 15,
+  "automatic_checks_pass": 15,
+  "pending_human_review": 15,
+  "totals": {
+    "最终打印页数": 17,
+    "试填格数": 718,
+    "增高行数": 191,
+    "优化前贴边或重叠提示": 67,
+    "优化后贴边或重叠提示": 0,
+    "优化后策略估算未达": 35
+  },
+  "zip": {
+    "file": "EXP-002.3-Excel-Templates.zip",
+    "members": 15,
+    "bytes": 165915,
+    "sha256": "9ea001009ff6a76794e94707cc72a99534f48370614cc89cea4a6d3eb5bdfe42"
+  }
+}

@@ -1,0 +1,5 @@
+001-5.0.6 {'values': True, 'merges': True, 'borders': True, 'heights': False, 'breaks': True, 'area': True} True {} {}
+0022-4.2.5 {'values': True, 'merges': True, 'borders': True, 'heights': False, 'breaks': True, 'area': True} True {} {}
+0023-5.10.5 {'values': True, 'merges': True, 'borders': True, 'heights': False, 'breaks': True, 'area': True} True {} {}
+1192-3.0.1-body {'candidate_characters': True} True {} {}
+1197-4.4.5-body {'candidate_characters': True} True {} {}

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\CodeSoft\EDAgent-Lab\experiments\EXP-002-DB33-1197\EXP-002.3\scripts\audit_history.py", line 222, in <module>
+    audit()
+  File "D:\CodeSoft\EDAgent-Lab\experiments\EXP-002-DB33-1197\EXP-002.3\scripts\audit_history.py", line 95, in audit
+    raise ValueError("Historical artifact identities disagree. Inspect before locking samples.")
+ValueError: Historical artifact identities disagree. Inspect before locking samples.

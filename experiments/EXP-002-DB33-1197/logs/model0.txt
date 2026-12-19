@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\CodeSoft\EDAgent-Lab\experiments\EXP-002-DB33-1197\scripts\model.py", line 66, in run
+    t=layout.join(parts,1.45,True,True)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CodeSoft\EDAgent-Lab\experiments\EXP-002-DB33-1197\../../tools\layout.py", line 49, in join
+    raise ValueError("Missing cells: keep blank regions explicit")
+ValueError: Missing cells: keep blank regions explicit
+75 [['5.11.5', 'Missing cells: keep blank regions explicit']]

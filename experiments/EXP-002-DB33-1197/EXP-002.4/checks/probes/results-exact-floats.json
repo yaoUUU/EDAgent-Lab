@@ -1,0 +1,92 @@
+{
+  "001-5.0.6": {
+    "claim": "model",
+    "checks": {
+      "values": true,
+      "merges": true,
+      "borders": true,
+      "heights": false,
+      "breaks": true,
+      "area": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "81b6d297e15d6cf350a101e9a88884f1efd63a3880f5780c4240c922ea8b38b6",
+      "pdf_sha256": "47ec31dfcbfa896da9aaeffe32508364e7ebc3541c5bf82d21392b8acd942fb2",
+      "page_text": true
+    }
+  },
+  "0022-4.2.5": {
+    "claim": "model",
+    "checks": {
+      "values": true,
+      "merges": true,
+      "borders": true,
+      "heights": false,
+      "breaks": true,
+      "area": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "74dee8b47d80bbed05b2e7199a1b9ef1fdbbe6f12c73df5735d91046183fd57d",
+      "pdf_sha256": "ea35ae16eef19c89a1f966f9b837929a294ff014ec0e17abbeee5f85cdc55123",
+      "page_text": true
+    }
+  },
+  "0023-5.10.5": {
+    "claim": "model",
+    "checks": {
+      "values": true,
+      "merges": true,
+      "borders": true,
+      "heights": false,
+      "breaks": true,
+      "area": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 2,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "952fb7e4cf0e17d3151c2e3ff675e2fc46a112e2d228bf43405b2f303973c840",
+      "pdf_sha256": "ec24d20372e3f4200a56431770776b4cae10380892a098028cda22bf7a2adf14",
+      "page_text": true
+    }
+  },
+  "1192-3.0.1-body": {
+    "claim": "pdf",
+    "checks": {
+      "candidate_characters": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "61bba4045e088a7d68f4ce90b84bdb3c98052f580149eb205ac70bff5311e935",
+      "pdf_sha256": "0f52ec5575d384f2a5376b381b586c78851e2b4ebb0d6a5992b3ce0389e9a0b6",
+      "page_text": true
+    }
+  },
+  "1197-4.4.5-body": {
+    "claim": "pdf",
+    "checks": {
+      "candidate_characters": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "85f67e771f8f35bb5131cedfe6b72760e09fcd7056ae543508adb44bfc7c1326",
+      "pdf_sha256": "17d5e250372f3928b210e3b8835b2f0f6e17c5e0d293b967d750b10329eace0f",
+      "page_text": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "bound_to": "benchmarks\\exp0023\\accepted\\5.10.5.xlsx",
+  "build": {
+    "path": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\probes\\model\\0023-5.10.5.xlsx",
+    "sha256": "952fb7e4cf0e17d3151c2e3ff675e2fc46a112e2d228bf43405b2f303973c840",
+    "sheets": [
+      {
+        "name": "表5.10.5",
+        "rows": 38,
+        "columns": 17,
+        "objects": 1,
+        "merges_crossing_breaks": 0
+      }
+    ]
+  },
+  "checks": {
+    "values": true,
+    "merges": true,
+    "borders": true,
+    "heights": false,
+    "breaks": true,
+    "area": true
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "001-5.0.6": {
+    "claim": "model",
+    "checks": {
+      "values": true,
+      "merges": true,
+      "borders": true,
+      "heights": true,
+      "breaks": true,
+      "area": true,
+      "printed_objects": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "e0a07b13d118a3c57c3358f4c03fc3e26c89109ab2981051498bb64aa5c08ae8",
+      "pdf_sha256": "2b111a54a2f0b3c4ed0125cc1a03ca1029ea82c5fb3ea004b2c08239804faefe",
+      "page_text": true
+    }
+  },
+  "0022-4.2.5": {
+    "claim": "model",
+    "checks": {
+      "values": true,
+      "merges": true,
+      "borders": true,
+      "heights": true,
+      "breaks": true,
+      "area": true,
+      "printed_objects": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "578fbb2a45aeea7e52b1d33b1e79e697cbcfffac5ccc02eb5051cde69c7765e1",
+      "pdf_sha256": "d65f096f9697a62240913bd41189623b318aee71c61e25c85b98e2bb9e448c53",
+      "page_text": true
+    }
+  },
+  "0023-5.10.5": {
+    "claim": "model",
+    "checks": {
+      "values": true,
+      "merges": true,
+      "borders": true,
+      "heights": true,
+      "breaks": true,
+      "area": true,
+      "printed_objects": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 2,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "f1de1ec56133e444cd224cb0b293e94c5e56215f444191408430c730578fc80f",
+      "pdf_sha256": "a30a63ba6f9c99a282cbd00ec42c5190028dded1cec7018ea848e7ff7f285115",
+      "page_text": true
+    }
+  },
+  "1192-3.0.1-body": {
+    "claim": "pdf",
+    "checks": {
+      "candidate_characters": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "22369395b31bd7eb18f386004b900d765ef1a45e026d23dde15a56577d6de0f0",
+      "pdf_sha256": "72bc792b4fd629109bbc4a3973ffa6e3c1a6e7dfeada954f1125b6397aa41935",
+      "page_text": true
+    }
+  },
+  "1197-4.4.5-body": {
+    "claim": "pdf",
+    "checks": {
+      "candidate_characters": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "7cb8f09bb4954e3274b29d85b1a1f891606e706635ec8d5d1d9a835639b99ee0",
+      "pdf_sha256": "213df16e961ba819c40c21b86215c58f3eab212039f2ebab04c08a5081465fb0",
+      "page_text": true
+    }
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "sha256": "eb9ff72669b032a624a14d98c2341f4b5df572385cef87b93ea4ae30eed42a86",
+  "sheets": [
+    {
+      "name": "表8.2.16-5",
+      "samples": {
+        "D3": "江南创新产业园二期工程",
+        "D4": "浙江示例建设工程集团有限公司",
+        "D5": "浙江示例岩土工程有限公司",
+        "D6": "施工方案示例（2026-12）",
+        "E11": "模拟自检，所列记录齐备。\n专业工长或施工员： 李工\n项目专业质量检查员： 赵工",
+        "E12": "2026年12月18日",
+        "E13": "模拟复核，记录齐备。\n专业监理工程师或建设单位专业工程师： 周工",
+        "E14": "2026年12月18日",
+        "J3": "地基与基础",
+        "J4": "陈工",
+        "J5": "王工",
+        "J6": "DB33/T 1197-2020",
+        "I8": "3/3",
+        "I9": "3/3",
+        "I10": "3/3",
+        "K8": "现场复核\n见试填记录",
+        "K9": "实测0.08MPa\n已复测",
+        "K10": "实测96%\n已复测",
+        "N3": "样板区地基处理",
+        "N4": "24处",
+        "N5": "北区 A-1～A-3 轴",
+        "M8": "符合",
+        "M9": "符合",
+        "M10": "符合"
+      },
+      "fields": [
+        {
+          "ref": "D3",
+          "role": "单位(子单位)工程名称",
+          "start": 3,
+          "end": 3,
+          "old": 24.3,
+          "target": 30,
+          "new": 30.3,
+          "review": false
+        },
+        {
+          "ref": "D4",
+          "role": "施工单位",
+          "start": 4,
+          "end": 4,
+          "old": 21.6,
+          "target": 30,
+          "new": 29.85,
+          "review": false
+        },
+        {
+          "ref": "D5",
+          "role": "分包单位",
+          "start": 5,
+          "end": 5,
+          "old": 24.1,
+          "target": 30,
+          "new": 30.1,
+          "review": false
+        },
+        {
+          "ref": "D6",
+          "role": "施工依据",
+          "start": 6,
+          "end": 6,
+          "old": 21.2,
+          "target": 30,
+          "new": 30.2,
+          "review": false
+        },
+        {
+          "ref": "E11",
+          "role": "施工检查结论和签字",
+          "start": 11,
+          "end": 11,
+          "old": 42.5,
+          "target": 47,
+          "new": 47.0,
+          "review": false
+        },
+        {
+          "ref": "E12",
+          "role": "日期",
+          "start": 12,
+          "end": 12,
+          "old": 14.1,
+          "target": 18,
+          "new": 17.85,
+          "review": false
+        },
+        {
+          "ref": "E13",
+          "role": "监理验收结论和签字",
+          "start": 13,
+          "end": 13,
+          "old": 31.15,
+          "target": 37,
+          "new": 37.15,
+          "review": false
+        },
+        {
+          "ref": "E14",
+          "role": "日期",
+          "start": 14,
+          "end": 14,
+          "old": 14.0,
+          "target": 18,
+          "new": 17.75,
+          "review": false
+        },
+        {
+          "ref": "J3",
+          "role": "分部(子分部)工程名称",
+          "start": 3,
+          "end": 3,
+          "old": 24.3,
+          "target": 30,
+          "new": 30.3,
+          "review": false
+        },
+        {
+          "ref": "J4",
+          "role": "项目负责人",
+          "start": 4,
+          "end": 4,
+          "old": 21.6,
+          "target": 18,
+          "new": 29.85,
+          "review": false
+        },
+        {
+          "ref": "J5",
+          "role": "分包单位项目负责人",
+          "start": 5,
+          "end": 5,
+          "old": 24.1,
+          "target": 18,
+          "new": 30.1,
+          "review": false
+        },
+        {
+          "ref": "J6",
+          "role": "验收依据",
+          "start": 6,
+          "end": 6,
+          "old": 21.2,
+          "target": 18,
+          "new": 30.2,
+          "review": false
+        },
+        {
+          "ref": "I8",
+          "role": "抽样数量",
+          "start": 8,
+          "end": 8,
+          "old": 47.35,
+          "target": 18,
+          "new": 47.35,
+          "review": false
+        },
+        {
+          "ref": "I9",
+          "role": "抽样数量",
+          "start": 9,
+          "end": 9,
+          "old": 47.45,
+          "target": 18,
+          "new": 47.45,
+          "review": false
+        },
+        {
+          "ref": "I10",
+          "role": "抽样数量",
+          "start": 10,
+          "end": 10,
+          "old": 47.55,
+          "target": 18,
+          "new": 47.55,
+          "review": false
+        },
+        {
+          "ref": "K8",
+          "role": "检查记录",
+          "start": 8,
+          "end": 8,
+          "old": 47.35,
+          "target": 30,
+          "new": 47.35,
+          "review": false
+        },
+        {
+          "ref": "K9",
+          "role": "检查记录",
+          "start": 9,
+          "end": 9,
+          "old": 47.45,
+          "target": 30,
+          "new": 47.45,
+          "review": false
+        },
+        {
+          "ref": "K10",
+          "role": "检查记录",
+          "start": 10,
+          "end": 10,
+          "old": 47.55,
+          "target": 30,
+          "new": 47.55,
+          "review": false
+        },
+        {
+          "ref": "N3",
+          "role": "分项工程名称",
+          "start": 3,
+          "end": 3,
+          "old": 24.3,
+          "target": 30,
+          "new": 30.3,
+          "review": false
+        },
+        {
+          "ref": "N4",
+          "role": "检验批容量",
+          "start": 4,
+          "end": 4,
+          "old": 21.6,
+          "target": 18,
+          "new": 29.85,
+          "review": false
+        },
+        {
+          "ref": "N5",
+          "role": "检验批部位",
+          "start": 5,
+          "end": 5,
+          "old": 24.1,
+          "target": 30,
+          "new": 30.1,
+          "review": false
+        },
+        {
+          "ref": "M8",
+          "role": "检查结果",
+          "start": 8,
+          "end": 8,
+          "old": 47.35,
+          "target": 18,
+          "new": 47.35,
+          "review": false
+        },
+        {
+          "ref": "M9",
+          "role": "检查结果",
+          "start": 9,
+          "end": 9,
+          "old": 47.45,
+          "target": 18,
+          "new": 47.45,
+          "review": false
+        },
+        {
+          "ref": "M10",
+          "role": "检查结果",
+          "start": 10,
+          "end": 10,
+          "old": 47.55,
+          "target": 18,
+          "new": 47.55,
+          "review": false
+        }
+      ],
+      "changes": {
+        "3": 30.3,
+        "4": 29.85,
+        "5": 30.1,
+        "6": 30.2,
+        "11": 47.0,
+        "12": 17.85,
+        "13": 37.15,
+        "14": 17.75
+      }
+    }
+  ]
+}

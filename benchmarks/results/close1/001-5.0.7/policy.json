@@ -1,0 +1,21 @@
+{
+  "sha256": "4859b303fccf2d84c63ba2597a3b5ba019fd139c7c2b9203b35d02af3a76d49b",
+  "sheets": {
+    "表5.0.7": {
+      "fields": [
+        {
+          "right_of": "单位(子单位)工程名称",
+          "role": "单位(子单位)工程名称",
+          "sample": "滨江科创园一期综合楼",
+          "target": 27,
+          "priority": 1
+        }
+      ],
+      "budgets": [
+        0
+      ],
+      "step": 0.75,
+      "tolerance": 0.8
+    }
+  }
+}

@@ -1,0 +1,24 @@
+Inspect result written to file: logs/4.2.5.xlsx.inspect.ndjson
+4.2.5
+Inspect result written to file: logs/4.3.5.xlsx.inspect.ndjson
+4.3.5
+Inspect result written to file: logs/4.6.5.xlsx.inspect.ndjson
+4.6.5
+Inspect result written to file: logs/4.10.5.xlsx.inspect.ndjson
+4.10.5
+Inspect result written to file: logs/5.2.5.xlsx.inspect.ndjson
+5.2.5
+Inspect result written to file: logs/5.11.5.xlsx.inspect.ndjson
+5.11.5
+Inspect result written to file: logs/5.13.5.xlsx.inspect.ndjson
+5.13.5
+Inspect result written to file: logs/6.2.6-1.xlsx.inspect.ndjson
+6.2.6-1
+Inspect result written to file: logs/7.2.12-2.xlsx.inspect.ndjson
+7.2.12-2
+Inspect result written to file: logs/8.2.16-1.xlsx.inspect.ndjson
+8.2.16-1
+Inspect result written to file: logs/9.2.6-2.xlsx.inspect.ndjson
+9.2.6-2
+Inspect result written to file: logs/10.2.6.xlsx.inspect.ndjson
+10.2.6

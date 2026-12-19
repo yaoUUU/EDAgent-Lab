@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\CodeSoft\EDAgent-Lab\experiments\EXP-002-DB33-1197\scripts/model.py", line 4, in <module>
+    import layout
+ModuleNotFoundError: No module named 'layout'
+exit=1

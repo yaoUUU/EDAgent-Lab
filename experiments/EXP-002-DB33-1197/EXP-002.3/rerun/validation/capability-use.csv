@@ -1,0 +1,16 @@
+﻿表号,调用技能,阶段A历史适配器,阶段A既有检查,历史改进适配器,阶段B处理,空间工具,增高行数,人工改单
+4.4.5,engineering-form-inventory；engineering-template-review,生成,红字丢失,通过既有检查,复用阶段 A 历史改进模型,space.py；clearance.py；forms print-check,7,0
+4.8.5,engineering-form-inventory；engineering-template-review,生成,红字丢失,通过既有检查,复用阶段 A 历史改进模型,space.py；clearance.py；forms print-check,19,0
+4.12.5,engineering-form-inventory；engineering-template-review,生成,红字丢失,通过既有检查,复用阶段 A 历史改进模型；按原稿复合标题拆配验收项目和两行要求，编号按正文保留,space.py；clearance.py；forms print-check,16,0
+5.2.4-1,engineering-form-inventory；engineering-template-review,生成,红字丢失,通过既有检查,复用阶段 A 历史改进模型,space.py；clearance.py；forms print-check,17,0
+5.10.5,engineering-form-inventory；engineering-template-review,生成,红字丢失,通过既有检查,复用阶段 A 历史改进模型；恢复原稿钢桩方正度图,space.py；clearance.py；forms print-check,13,0
+6.3.5-4,engineering-form-inventory；engineering-template-review,生成,红字丢失,通过既有检查,复用阶段 A 历史改进模型,space.py；clearance.py；forms print-check,9,0
+6.4.4,engineering-form-inventory；engineering-template-review,生成,红字丢失,通过既有检查,复用阶段 A 历史改进模型,space.py；clearance.py；forms print-check,11,0
+7.3.4-.2,engineering-form-inventory；engineering-template-review,生成,红字丢失,通过既有检查,复用阶段 A 历史改进模型,space.py；clearance.py；forms print-check,18,0
+7.7.7-1,engineering-form-inventory；engineering-template-review,生成,通过,通过既有检查,复用阶段 A 历史改进模型；原稿证实接合一般项目、黏度、新拌制泥浆范围,space.py；clearance.py；forms print-check,20,0
+7.10.7-2,engineering-form-inventory；engineering-template-review,生成,通过,通过既有检查,复用阶段 A 历史改进模型,space.py；clearance.py；forms print-check,5,0
+8.2.16-5,engineering-form-inventory；engineering-template-review,生成,通过,通过既有检查,复用阶段 A 历史改进模型,space.py；clearance.py；forms print-check,8,0
+8.3.10,engineering-form-inventory；engineering-template-review,生成,通过,通过既有检查,复用阶段 A 历史改进模型,space.py；clearance.py；forms print-check,5,0
+9.3.6-1,engineering-form-inventory；engineering-template-review,生成,红字丢失,通过既有检查,复用阶段 A 历史改进模型,space.py；clearance.py；forms print-check,8,0
+9.5.5-2,engineering-form-inventory；engineering-template-review,生成,红字丢失,通过既有检查,复用阶段 A 历史改进模型,space.py；clearance.py；forms print-check,18,0
+10.3.5,engineering-form-inventory；engineering-template-review,生成,红字丢失,旧修复断言失败,从阶段 A 原始网格恢复；合回跨页监理标题和签署栏，保留年月日,space.py；clearance.py；forms print-check,17,0

@@ -1,0 +1,270 @@
+{
+  "sha256": "acf45626061c716af9c891c8ae3881fa0893d8affc0e6dffc0452ce8cb08cbb4",
+  "sheets": {
+    "表4.4.5": {
+      "step": 0.75,
+      "tolerance": 0.8,
+      "budgets": [
+        185.45
+      ],
+      "fields": [
+        {
+          "ref": "D3",
+          "role": "单位(子单位)工程名称",
+          "sample": "江南创新产业园二期工程",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "D4",
+          "role": "施工单位",
+          "sample": "浙江示例建设工程集团有限公司",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "D5",
+          "role": "分包单位",
+          "sample": "浙江示例岩土工程有限公司",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "D6",
+          "role": "施工依据",
+          "sample": "施工方案示例（2026-12）",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "E15",
+          "role": "施工检查结论和签字",
+          "sample": "模拟自检，所列记录齐备。\n专业工长或施工员： 李工\n项目专业质量检查员： 赵工",
+          "target": 47,
+          "priority": 0,
+          "existing": "专业工长或施工员：\n项目专业质量检查员："
+        },
+        {
+          "ref": "E16",
+          "role": "日期",
+          "sample": "2026年12月18日",
+          "target": 18,
+          "priority": 0,
+          "existing": "年    月    日"
+        },
+        {
+          "ref": "E17",
+          "role": "监理验收结论和签字",
+          "sample": "模拟复核，记录齐备。\n专业监理工程师或建设单位专业工程师： 周工",
+          "target": 37,
+          "priority": 0,
+          "existing": "专业监理工程师或建设单位专业工程师："
+        },
+        {
+          "ref": "E18",
+          "role": "日期",
+          "sample": "2026年12月18日",
+          "target": 18,
+          "priority": 0,
+          "existing": "年    月    日"
+        },
+        {
+          "ref": "I3",
+          "role": "分部(子分部)工程名称",
+          "sample": "地基与基础",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "I4",
+          "role": "项目负责人",
+          "sample": "陈工",
+          "target": 18,
+          "priority": 1
+        },
+        {
+          "ref": "I5",
+          "role": "分包单位项目负责人",
+          "sample": "王工",
+          "target": 18,
+          "priority": 1
+        },
+        {
+          "ref": "I6",
+          "role": "验收依据",
+          "sample": "DB33/T 1197-2020",
+          "target": 18,
+          "priority": 1
+        },
+        {
+          "ref": "H8",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "H9",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "H10",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "H11",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "H12",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "H13",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "H14",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "J8",
+          "role": "检查记录",
+          "sample": "现场复核\n见试填记录",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "J9",
+          "role": "检查记录",
+          "sample": "实测96%\n已复测",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "J10",
+          "role": "检查记录",
+          "sample": "实测96%\n已复测",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "J11",
+          "role": "检查记录",
+          "sample": "实测+4mm\n复测+3mm",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "J12",
+          "role": "检查记录",
+          "sample": "实测96%\n已复测",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "J13",
+          "role": "检查记录",
+          "sample": "实测+4mm\n复测+3mm",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "J14",
+          "role": "检查记录",
+          "sample": "实测+4mm\n复测+3mm",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "M3",
+          "role": "分项工程名称",
+          "sample": "样板区地基处理",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "M4",
+          "role": "检验批容量",
+          "sample": "24处",
+          "target": 18,
+          "priority": 1
+        },
+        {
+          "ref": "M5",
+          "role": "检验批部位",
+          "sample": "北区 A-1～A-3 轴",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "L8",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "L9",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "L10",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "L11",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "L12",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "L13",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "L14",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        }
+      ]
+    }
+  }
+}

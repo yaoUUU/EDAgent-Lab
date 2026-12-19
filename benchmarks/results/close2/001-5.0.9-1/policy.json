@@ -1,0 +1,21 @@
+{
+  "sha256": "58b66af331857e0ab7acf6e60a90595cdf81373fc5b9670497419df6b7ee9419",
+  "sheets": {
+    "表5.0.9-1": {
+      "fields": [
+        {
+          "ref": "B4",
+          "role": "复核部位",
+          "sample": "二区基础",
+          "target": 27,
+          "priority": 1
+        }
+      ],
+      "budgets": [
+        0
+      ],
+      "step": 0.75,
+      "tolerance": 0.8
+    }
+  }
+}

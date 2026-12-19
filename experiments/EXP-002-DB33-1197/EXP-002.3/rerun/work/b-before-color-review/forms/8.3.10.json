@@ -1,0 +1,713 @@
+{
+  "checks": {
+    "static": true,
+    "all_fixed_cells_and_merges": true,
+    "source_characters": true,
+    "a4_print_area": true,
+    "editable_static_cells": true,
+    "objects_retained": true,
+    "printed_a4_and_artwork": true,
+    "filled_save_and_reopen": true,
+    "pdf_round_trip": true,
+    "trial_clearance": true
+  },
+  "static_errors": [],
+  "rule": {
+    "name": "表8.3.10",
+    "rows": 16,
+    "cols": 14,
+    "breaks": [],
+    "cells": {
+      "A1": "表8.3.10  回灌管井运行检验批质量验收检查用表",
+      "A2": "编号：010402□□□",
+      "A3": "单位（子单位）\n工程名称",
+      "A4": "施工单位",
+      "A5": "分包单位",
+      "A6": "施工依据",
+      "H3": "分部（子分部）\n工程名称",
+      "H4": "项目负责人",
+      "H5": "分包单位项目\n负责人",
+      "H6": "验收依据",
+      "L3": "分项工程\n名称",
+      "L4": "检验批容量",
+      "L5": "检验批部位",
+      "A7": "验收项目",
+      "G7": "1  设计要求\n2  规范规定",
+      "A8": "主\n控\n项\n目",
+      "A10": "一\n般\n项\n目",
+      "A13": "施工单位\n检查结果",
+      "A15": "监理单位\n（建设单位）\n验收结论",
+      "B8": "l",
+      "B9": "2",
+      "B10": "l",
+      "B11": "2",
+      "B12": "3",
+      "C8": "观测井水位",
+      "C9": "回灌水质",
+      "C10": "回灌量",
+      "C11": "回灌压力",
+      "C12": "回扬",
+      "E13": "专业工长或施工员：\n项目专业质量检查员：",
+      "E14": "年    月    日",
+      "E15": "专业监理工程师或建设单位专业工程师：",
+      "E16": "年    月    日",
+      "F8": "设计值（  ）",
+      "F9": "不低于回灌目\n的层水质",
+      "F10": "+10%\n0",
+      "F11": "+5%\n0",
+      "F12": "设计要求",
+      "I7": "最小／实际抽样数量",
+      "K7": "检查记录",
+      "M7": "检查结果"
+    },
+    "merges": [
+      "A1:N1",
+      "A2:N2",
+      "A3:C3",
+      "A4:C4",
+      "A5:C5",
+      "A6:C6",
+      "D3:G3",
+      "D4:G4",
+      "D5:G5",
+      "D6:G6",
+      "H3:I3",
+      "H4:I4",
+      "H5:I5",
+      "H6:I6",
+      "J3:K3",
+      "J4:K4",
+      "J5:K5",
+      "J6:N6",
+      "L3:M3",
+      "L4:M4",
+      "L5:M5",
+      "A7:F7",
+      "G7:H7",
+      "A8:A9",
+      "A10:A12",
+      "A13:D14",
+      "A15:D16",
+      "C8:E8",
+      "C9:E9",
+      "C10:E10",
+      "C11:E11",
+      "C12:E12",
+      "E13:N13",
+      "E14:N14",
+      "E15:N15",
+      "E16:N16",
+      "F8:H8",
+      "F9:H9",
+      "F10:H10",
+      "F11:H11",
+      "F12:H12",
+      "I7:J7",
+      "I8:J8",
+      "I9:J9",
+      "I10:J10",
+      "I11:J11",
+      "I12:J12",
+      "K7:L7",
+      "K8:L8",
+      "K9:L9",
+      "K10:L10",
+      "K11:L11",
+      "K12:L12",
+      "M7:N7",
+      "M8:N8",
+      "M9:N9",
+      "M10:N10",
+      "M11:N11",
+      "M12:N12"
+    ],
+    "frame": "A3:N16"
+  },
+  "printing": {
+    "final": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "1c2506bedf163a54dec77dafa4ba696328a8f346d12f1550bbaa58bb9fee65a6",
+      "pdf_sha256": "b11ee0d1d95604cdacd1f45d3940fa333d9e82ce56a8c536d32582eda723ea2d",
+      "page_text": true
+    },
+    "before": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "bd6b3892dff9be77876374a52ed0ea6f35eae190b9f34f4bb699341635085457",
+      "pdf_sha256": "b6f49041ae4fa808299c6ff525554a6d87b704f37082b2a0b123d2fd6373d355",
+      "page_text": true
+    },
+    "filled": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "637eddd68286a8498bc092cc962d2849c970e54f9def637aaa846d194ad8545d",
+      "pdf_sha256": "bd9cdc4ede0d4b233838fe553d4cfc89b696a065be831272ea3caeabf2c3dce2",
+      "page_text": true
+    }
+  },
+  "clearance": {
+    "before": [
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "D3",
+        "text_match": true,
+        "gap": 7.0,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "D4",
+        "text_match": true,
+        "gap": 2.6,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "D5",
+        "text_match": true,
+        "gap": 2.6,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "D6",
+        "text_match": true,
+        "gap": 4.7,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "J3",
+        "text_match": true,
+        "gap": 3.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "J4",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "J5",
+        "text_match": true,
+        "gap": 7.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "J6",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "N3",
+        "text_match": true,
+        "gap": 1.6,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "N4",
+        "text_match": true,
+        "gap": 10.9,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "N5",
+        "text_match": true,
+        "gap": 1.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "E13",
+        "text_match": true,
+        "gap": 1.7,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "E14",
+        "text_match": true,
+        "gap": 1.2,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "E15",
+        "text_match": true,
+        "gap": 1.7,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "E16",
+        "text_match": true,
+        "gap": 1.2,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "I8",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "I9",
+        "text_match": true,
+        "gap": 11.5,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "I10",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "I11",
+        "text_match": true,
+        "gap": 11.2,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "I12",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "K8",
+        "text_match": true,
+        "gap": 5.8,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "K9",
+        "text_match": true,
+        "gap": 6.0,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "K10",
+        "text_match": true,
+        "gap": 5.8,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "K11",
+        "text_match": true,
+        "gap": 5.7,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "K12",
+        "text_match": true,
+        "gap": 5.8,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "M8",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "M9",
+        "text_match": true,
+        "gap": 11.5,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "M10",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "M11",
+        "text_match": true,
+        "gap": 11.2,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "M12",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      }
+    ],
+    "filled": [
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "D3",
+        "text_match": true,
+        "gap": 7.0,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "D4",
+        "text_match": true,
+        "gap": 2.6,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "D5",
+        "text_match": true,
+        "gap": 2.6,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "D6",
+        "text_match": true,
+        "gap": 4.7,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "J3",
+        "text_match": true,
+        "gap": 3.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "J4",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "J5",
+        "text_match": true,
+        "gap": 10.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "J6",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "N3",
+        "text_match": true,
+        "gap": 2.3,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "N4",
+        "text_match": true,
+        "gap": 10.9,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "N5",
+        "text_match": true,
+        "gap": 2.3,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "E13",
+        "text_match": true,
+        "gap": 1.7,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "E14",
+        "text_match": true,
+        "gap": 1.2,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "E15",
+        "text_match": true,
+        "gap": 1.7,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "E16",
+        "text_match": true,
+        "gap": 1.2,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "I8",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "I9",
+        "text_match": true,
+        "gap": 11.5,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "I10",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "I11",
+        "text_match": true,
+        "gap": 11.2,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "I12",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "K8",
+        "text_match": true,
+        "gap": 5.8,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "K9",
+        "text_match": true,
+        "gap": 6.0,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "K10",
+        "text_match": true,
+        "gap": 5.8,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "K11",
+        "text_match": true,
+        "gap": 5.7,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "K12",
+        "text_match": true,
+        "gap": 5.8,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "M8",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "M9",
+        "text_match": true,
+        "gap": 11.5,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "M10",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "M11",
+        "text_match": true,
+        "gap": 11.2,
+        "overlap": false,
+        "review": false
+      },
+      {
+        "sheet": "表8.3.10",
+        "page": 1,
+        "ref": "M12",
+        "text_match": true,
+        "gap": 11.4,
+        "overlap": false,
+        "review": false
+      }
+    ]
+  },
+  "history_delta": {
+    "first_historical_sha256": "5704528aa8898e71e4e9e63f416faa929c72f329159162c60e0d456f7283a867",
+    "text_multiset_unchanged": true,
+    "old_cells": 38,
+    "current_cells": 41,
+    "old_merges": 56,
+    "current_merges": 59,
+    "old_print_pages": 1,
+    "current_print_pages": 1
+  },
+  "sha256": "1c2506bedf163a54dec77dafa4ba696328a8f346d12f1550bbaa58bb9fee65a6",
+  "estimated_unmet": []
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "path": "benchmarks\\exp0022\\original\\4.2.5.xlsx",
+    "sha256": "578627384d0a4825ba60a038bfccf6ec56ac2a5e21c80129d4678e0011ab8443",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\4.2.5.xlsx",
+    "sha256": "ecb97ce9b7c8a4c1dc99b815541b5427167a62a2a16533a84d672ef7d47cfc0f",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\4.2.5.xlsx",
+    "sha256": "ecb97ce9b7c8a4c1dc99b815541b5427167a62a2a16533a84d672ef7d47cfc0f",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\original\\4.3.5.xlsx",
+    "sha256": "17262d05ce08189dca9b6811a137b2eedb6cfaea85592f8a887f225384c82e4d",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\4.3.5.xlsx",
+    "sha256": "c22b99309c1ae50a0a1c15ec8c94e38a8ef2ebaab860036187c663327f65ad02",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\4.3.5.xlsx",
+    "sha256": "c22b99309c1ae50a0a1c15ec8c94e38a8ef2ebaab860036187c663327f65ad02",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\original\\4.6.5.xlsx",
+    "sha256": "348782efebbbcf9449d1895618d6214600396c24367266df685a44eaffa544a6",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\4.6.5.xlsx",
+    "sha256": "c12bb32928c288da917f178fe1a80b71d90cf1c8118dca932c8239f5ea767ad1",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\4.6.5.xlsx",
+    "sha256": "c12bb32928c288da917f178fe1a80b71d90cf1c8118dca932c8239f5ea767ad1",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\original\\4.10.5.xlsx",
+    "sha256": "0481b9c177ec6abfed37f6020b77472bb586d0477a1f4df07131ffb3094e30b4",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\4.10.5.xlsx",
+    "sha256": "4714ef1b3acabacf7a5408f8bbb74bbac484cd2c7939d549e2b9c0c7abf60060",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\4.10.5.xlsx",
+    "sha256": "4714ef1b3acabacf7a5408f8bbb74bbac484cd2c7939d549e2b9c0c7abf60060",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\original\\5.2.5.xlsx",
+    "sha256": "ffc76ee2fb0ee922befc9f29d8e9651f22707dd35c7986225a3e600bcb9b52f9",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\5.2.5.xlsx",
+    "sha256": "9a36c61050c9baec80b91de06aa0162a98f2ac9382bfaf00d4abe288d5e68e15",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\5.2.5.xlsx",
+    "sha256": "9a36c61050c9baec80b91de06aa0162a98f2ac9382bfaf00d4abe288d5e68e15",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\original\\5.11.5.xlsx",
+    "sha256": "26162efe6fed18b286ba4044601921bed09632b06cf990cfbfaabf0067a42640",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\5.11.5.xlsx",
+    "sha256": "e3ab377b2898d2b4a39057c0f89a19d497673031787ceec847f1c6b0abecad52",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\5.11.5.xlsx",
+    "sha256": "e3ab377b2898d2b4a39057c0f89a19d497673031787ceec847f1c6b0abecad52",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\original\\5.13.5.xlsx",
+    "sha256": "2e08941be073f2468cfd90203f174363776311adbbeab962b82f2b5ac880aa18",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\5.13.5.xlsx",
+    "sha256": "1f469c3ecd0e98e0b31b985e6c6f6bc485ab081f341d5c0d31d8ffa8ea3db13f",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\5.13.5.xlsx",
+    "sha256": "1f469c3ecd0e98e0b31b985e6c6f6bc485ab081f341d5c0d31d8ffa8ea3db13f",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\original\\6.2.6-1.xlsx",
+    "sha256": "a391f81f9f478fa8de5df627f4a8f445f914d336361f73fb7f8107addf45cb12",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\6.2.6-1.xlsx",
+    "sha256": "9b9f78f4b23e281115fb0c4e013878b1d90022f2dc6b23807aa16ea931d968ac",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\6.2.6-1.xlsx",
+    "sha256": "9b9f78f4b23e281115fb0c4e013878b1d90022f2dc6b23807aa16ea931d968ac",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\original\\7.2.12-2.xlsx",
+    "sha256": "7177b274546dfd8dd55831aaa678d19f36e98fae444a07c4ff72931b5424f29f",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\7.2.12-2.xlsx",
+    "sha256": "c018f06608d8377295928c09f5878786312613b5dc80cf0f2ba6f1a04389452e",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\7.2.12-2.xlsx",
+    "sha256": "c018f06608d8377295928c09f5878786312613b5dc80cf0f2ba6f1a04389452e",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\original\\8.2.16-1.xlsx",
+    "sha256": "810302d80666215e90f05e52673aecc32bdc558c1df5053261199eb9dc3766d8",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\8.2.16-1.xlsx",
+    "sha256": "a503771eb80a2f0bc003e2dc25fe2e4544b95da4e732a022479d98f4fc7e4c05",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\8.2.16-1.xlsx",
+    "sha256": "a503771eb80a2f0bc003e2dc25fe2e4544b95da4e732a022479d98f4fc7e4c05",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\original\\9.2.6-2.xlsx",
+    "sha256": "7f01411f51a9e2b2950dffccff59af705b2b55f92ea02f108e3b4253035c6a0d",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\9.2.6-2.xlsx",
+    "sha256": "06a4a6dee8e35c4171b8fb745fb2b92dca9e27bb1a8e1051c94b0e873644cefc",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\9.2.6-2.xlsx",
+    "sha256": "06a4a6dee8e35c4171b8fb745fb2b92dca9e27bb1a8e1051c94b0e873644cefc",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\original\\10.2.6.xlsx",
+    "sha256": "67f3debb5e347801ff307b5e04efe74b76696aab839d44ab184782dbb39bd56a",
+    "matches": true
+  },
+  {
+    "path": "benchmarks\\exp0022\\accepted\\10.2.6.xlsx",
+    "sha256": "f654a1c77b6d4624c8a2f70e87c0986a066f17b1650b1b600f8cef8c34590277",
+    "matches": true
+  },
+  {
+    "path": "experiments\\EXP-002-DB33-1197\\EXP-002.2\\optimized\\10.2.6.xlsx",
+    "sha256": "f654a1c77b6d4624c8a2f70e87c0986a066f17b1650b1b600f8cef8c34590277",
+    "matches": true
+  }
+]

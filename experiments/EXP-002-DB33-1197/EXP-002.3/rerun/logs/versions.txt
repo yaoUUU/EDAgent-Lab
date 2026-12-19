@@ -1,0 +1,10 @@
+Python 3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]
+openpyxl=3.1.5
+pdfplumber=0.11.9
+pypdfium2=5.13.0
+Pillow=13.0.0
+v24.22.1
+2.8.158
+2026-12-19T14:36:22.6483695+08:00 Excel 16.0 Microsoft Print to PDF 在 Ne01:
+git version 2.55.0.windows.5
+7.7.0

@@ -1,0 +1,18 @@
+commit 6cb53bdb091b5ccd70694c8427ce8bb7af5e0922
+Author:     yaoUUU <2322319866@qq.com>
+AuthorDate: Fri Dec 18 15:37:57 2026 +0800
+Commit:     yaoUUU <2322319866@qq.com>
+CommitDate: Fri Dec 18 15:37:57 2026 +0800
+
+    first commit
+?? experiments/EXP-002-DB33-1197/
+
+numpy              2.3.5
+openpyxl           3.1.5
+pdf2image          1.17.0
+pdfminer.six       20251230
+pdfplumber         0.11.9
+pillow             13.0.0
+pypdf              6.21.4
+pypdfium2          5.13.0
+

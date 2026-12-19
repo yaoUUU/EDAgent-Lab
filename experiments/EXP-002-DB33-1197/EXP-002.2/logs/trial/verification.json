@@ -1,0 +1,994 @@
+{
+ "4.2.5": {
+  "original": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "578627384d0a4825ba60a038bfccf6ec56ac2a5e21c80129d4678e0011ab8443",
+   "pdf_sha256": "02bdfc6f60c42a5181b524cdc7222c96bab92c1e80fc30427247be4d1f262ef8",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.085
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "ecb97ce9b7c8a4c1dc99b815541b5427167a62a2a16533a84d672ef7d47cfc0f",
+   "pdf_sha256": "676a90499ed45d82d8fa82898931b70a7cb36b678cf3087a96fca8dc24b0c56c",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.1323
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "fc8f46eacfa2897a2cd8b776c99552bba8a9a025dfb1fb9f484654ff8c325a44",
+   "pdf_sha256": "80b1e32d2969ab2011a2e5f7a55b85a9f2d0997113ca78b77ca1d1678d7a9ed3",
+   "risk": [
+    [
+     "J9",
+     0.4
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.085
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "558c25c7f97f9fb0a49a37d903259cb0fa3c4997782400ce6e6fa742033a13f7",
+   "pdf_sha256": "6acc5d0e40254d31d3db8ab1140cdc1ada7474c4ddd59535eba85fbb34e5cdfc",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.1323
+   ]
+  }
+ },
+ "4.3.5": {
+  "original": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "17262d05ce08189dca9b6811a137b2eedb6cfaea85592f8a887f225384c82e4d",
+   "pdf_sha256": "e246f09904cf16cb2e0cc682ee118d7d1ac2bc425fdef96988a7aa84838443fa",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.24
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "c22b99309c1ae50a0a1c15ec8c94e38a8ef2ebaab860036187c663327f65ad02",
+   "pdf_sha256": "935627de0d213e552241e77bfacfacdd985742b420bb40afe0684a07c10a8200",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.2759
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "667f8e1768881001255a39c2e8c57de4c9931337d07b6c9c47a6ba119ea90b96",
+   "pdf_sha256": "0a48ff7f52bd9de7cc22d508e0709835c2e23ed34206b4dc4d004c6d7c47abe6",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.24
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "6ba5dee8831918c4dfb5c9089b17fec87b88651c98d07fd86c58ac7d5ae96d8f",
+   "pdf_sha256": "eb17dbfb24cc569f99600e25e3db94ba51346ff51a29870ed3661f2a39fe9585",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.2759
+   ]
+  }
+ },
+ "4.6.5": {
+  "original": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "348782efebbbcf9449d1895618d6214600396c24367266df685a44eaffa544a6",
+   "pdf_sha256": "438efc09836d1d1771c94fd8889b6743897c90684bf2236bc7772e5c30284ef1",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.1861
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "02aa7eae5e1cf86f1751d66d440dde2d976d90bbd04f2c8643ca2dbceef24dd7",
+   "pdf_sha256": "e3414955a811139b46a287f2c82ce3c616b15d65bb7ca86c8e76a1c1bdd9517b",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.3248
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "9bb47d2fd2df6202d4a270b29505996ff43c961af22eab03cb9fdbb7b3d87598",
+   "pdf_sha256": "41799eeb622f57f3e81334269991d35c01600d0598e9f907fa456ddbff052496",
+   "risk": [
+    [
+     "E23",
+     0.0
+    ],
+    [
+     "K8",
+     -0.4
+    ],
+    [
+     "K9",
+     -0.5
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.1861
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "6ffd11f8361e90775986bd6af5f1ec3135be34e072a571f7f0b72b12a49cfaad",
+   "pdf_sha256": "fedc341633b210cbd2aa0fcc367a3f250bd8eaed98f6641b2ea4a2ce1b6bc687",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.3248
+   ]
+  }
+ },
+ "4.10.5": {
+  "original": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "0481b9c177ec6abfed37f6020b77472bb586d0477a1f4df07131ffb3094e30b4",
+   "pdf_sha256": "2d08d53a2537cd2ad6f52094dc460cb40c324dbe2a99df1fe70c141896f040a1",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.179
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "96d3519fb285a2e00b9b1a133160369422ac5d34fa60e18fb382eb3aca8e2c8c",
+   "pdf_sha256": "373b92defa22f75070d96861d633a04a003b445792177359db0e66be4a81b779",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.411
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "8750ab6ed522f00e46b4fb5957d6c3cd9ab057ffb6110a42b1627d8fdd8a72b1",
+   "pdf_sha256": "38266dd77affa9ec9d26a6707b1e4bfa8a3dae981dbe040a75fb9a1abedf97a5",
+   "risk": [
+    [
+     "J8",
+     -2.0
+    ],
+    [
+     "J9",
+     -2.0
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.179
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "2edead1408db7b683fb8fc441e7f721d5711404bd77beda08c194ab69406f396",
+   "pdf_sha256": "147246e463551c9d0fc4d22751c735c8b39660573bc1354d1d6705557e140d5f",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.411
+   ]
+  }
+ },
+ "5.2.5": {
+  "original": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "ffc76ee2fb0ee922befc9f29d8e9651f22707dd35c7986225a3e600bcb9b52f9",
+   "pdf_sha256": "d594ff3652c3ad47c58ae56f5abc3dafd1749fedbe188bf05f107543624a6f4c",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.5117
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "9a36c61050c9baec80b91de06aa0162a98f2ac9382bfaf00d4abe288d5e68e15",
+   "pdf_sha256": "f23c2227bdc4af419e16890021da0afbbc71dba06d75fa5ae4e677e39fdf7bda",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.5222
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "34083b349a96a15c8a531b5cbb7b2754e8eb42217e14e5237e655af19eaa1558",
+   "pdf_sha256": "f0677cb7f0d41270f43e6da94bdf39395f96e177f3bd13cdd9b5c00c8fbf3320",
+   "risk": [
+    [
+     "D4",
+     -3.9
+    ],
+    [
+     "L9",
+     -2.0
+    ],
+    [
+     "E28",
+     -0.2
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.5117
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "8e3fe28944a8986f3d6836106001283d5313eb649d6be0a51a13e4b32ff735af",
+   "pdf_sha256": "eb159a40f755bd5fe4ade4b7b79e2f9110ebc6420b66252ac9669413672eb6e5",
+   "risk": [
+    [
+     "D4",
+     -1.7
+    ],
+    [
+     "L9",
+     -2.0
+    ],
+    [
+     "E28",
+     -0.2
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.5222
+   ]
+  }
+ },
+ "5.11.5": {
+  "original": {
+   "ok": true,
+   "pages": 2,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "26162efe6fed18b286ba4044601921bed09632b06cf990cfbfaabf0067a42640",
+   "pdf_sha256": "02caa6688b8068693d07b358f9db4deee5c9a4ef4d2e2ecb56e614304f39ce4b",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true,
+    true
+   ],
+   "growth": [
+    1.3318,
+    0.7825
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 2,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "49d14dfff49bc1288cadf29287216d77db04155085a360a61469fa5925303926",
+   "pdf_sha256": "408fddf0d46c313f8908afb0eef15d53ac518fc16ca88dad5dc93fa04aaa49f0",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true,
+    true
+   ],
+   "growth": [
+    1.445,
+    0.8476
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 2,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "050198c3ab7f197637828eedb6a3c38504898d01184b75644baa2db347da3f05",
+   "pdf_sha256": "f4cafa4210b7df4ed805f894c30c9a0a7122cc7e3c0ed71c8ca28ddd1f39e2db",
+   "risk": [
+    [
+     "P9",
+     -2.0
+    ],
+    [
+     "R21",
+     -2.4
+    ],
+    [
+     "F4",
+     -3.8
+    ],
+    [
+     "G30",
+     -1.0
+    ],
+    [
+     "G32",
+     0.2
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true,
+    true
+   ],
+   "growth": [
+    1.3318,
+    0.7825
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 2,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "4d468611cbcfc6ae63f0c0d4424c90df3942922c5648d85dda9b9d9dac8670d9",
+   "pdf_sha256": "d1bd32a77a6849af757647276a774e9b6c46bbddd3ab385a5935cb3e7b2dd07a",
+   "risk": [
+    [
+     "R21",
+     0.2
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true,
+    true
+   ],
+   "growth": [
+    1.445,
+    0.8476
+   ]
+  }
+ },
+ "5.13.5": {
+  "original": {
+   "ok": true,
+   "pages": 2,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "2e08941be073f2468cfd90203f174363776311adbbeab962b82f2b5ac880aa18",
+   "pdf_sha256": "d32181b1ee096d865b610a8cb087ccfd5dc42774a70964246069545a87e665ac",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true,
+    true
+   ],
+   "growth": [
+    1.3371,
+    1.1757
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 2,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "1f469c3ecd0e98e0b31b985e6c6f6bc485ab081f341d5c0d31d8ffa8ea3db13f",
+   "pdf_sha256": "c5b3cb28ec37833851a2a40e827af181f9ed42c9dbcc4bdb9d25cc6967872982",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true,
+    true
+   ],
+   "growth": [
+    1.3614,
+    1.1878
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 2,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "92fba27fbf270cfcbcb5402e784ba6e1938282dd762d6c3940487f940e1d4092",
+   "pdf_sha256": "6f87828f7c759c406ac55bdf778a077285a7bbb6828e8b341f0805f2a4ce81a6",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true,
+    true
+   ],
+   "growth": [
+    1.3371,
+    1.1757
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 2,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "7c3ed876de25283b060efec3d9f7ef49bb63aec7cdd38663ab2313cde2716c96",
+   "pdf_sha256": "8717b79d4d89d88d032ff6d633eaa406d18d3df8aa17e50caf550597198cf8fd",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true,
+    true
+   ],
+   "growth": [
+    1.3614,
+    1.1878
+   ]
+  }
+ },
+ "6.2.6-1": {
+  "original": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "a391f81f9f478fa8de5df627f4a8f445f914d336361f73fb7f8107addf45cb12",
+   "pdf_sha256": "f63938332c939209a88d171b0cf929dd1d9c0c51ee0b383852d45f31a1931cce",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    0.9059
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "623f8636d72adac9391a81d40a4e23690ecc63d8bfc6e84d8672f039042c8d85",
+   "pdf_sha256": "149cc430ab9ca4786004bb0e48540549d19ed667144a4e5b2001385027b07935",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.125
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "0570e1ac19baeaed917672add1de28f4a21aab7efb6e91465b2d25d97e1428b3",
+   "pdf_sha256": "4f46264e72a03b2b744e6e92a705ca6be4f5bc4fbdec45794cb305d013bc0023",
+   "risk": [
+    [
+     "D4",
+     -3.8
+    ],
+    [
+     "E18",
+     -1.2
+    ],
+    [
+     "E20",
+     0.0
+    ],
+    [
+     "K9",
+     -2.0
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    0.9059
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "0ab69afdb81a14eaf58ba41c09b78f5ad18e7c933c6be2d0cfba5737de8f5e9b",
+   "pdf_sha256": "96318fb8b6ae50788217f47dcdde89dbb2dc20066916fc977c1e7949c9b12f40",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.125
+   ]
+  }
+ },
+ "7.2.12-2": {
+  "original": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "7177b274546dfd8dd55831aaa678d19f36e98fae444a07c4ff72931b5424f29f",
+   "pdf_sha256": "febf617d0ba9297520d3dcc671c16edaaedc08291912926dbd3cc1a82500b096",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.0149
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "47bc238d367be95c9fcd9c850d735da53eabaed6606939134e8bdc7121fbb1ef",
+   "pdf_sha256": "41aa0408f1d5f0df2a1669535a9510d367162577af57a2183a08a23badb3966a",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.2284
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "ea9cd101f0d074e7451ee1262d5ec726da10e9d7ab6b053f2838a342afc342cd",
+   "pdf_sha256": "f3d14a2dff6d4c157857c6ea0de304da3367dd8c564f2eaf5c8a3b03878d852b",
+   "risk": [
+    [
+     "E21",
+     0.0
+    ],
+    [
+     "K8",
+     -2.0
+    ],
+    [
+     "K9",
+     -2.0
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.0149
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "569b3a93840c5aac686f5834acfd5bd2099d62f221b3cdba569f645f3b657bf0",
+   "pdf_sha256": "000eccfd2336dafd9f321f053e8176dd675c14a2c2e08c231ae8495d1395e782",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.2284
+   ]
+  }
+ },
+ "8.2.16-1": {
+  "original": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "810302d80666215e90f05e52673aecc32bdc558c1df5053261199eb9dc3766d8",
+   "pdf_sha256": "3decd4c2a92b788e139ef350c7098b0a0f2a604a7165f3d0170a291bf046268f",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.0484
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "a503771eb80a2f0bc003e2dc25fe2e4544b95da4e732a022479d98f4fc7e4c05",
+   "pdf_sha256": "e4726ae9d4587af7a5ba6c2164fce8d377f6fe5820c7121bbc2fe6e7a39911b1",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.0864
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "40cd3a6a6898f7a78014c710a680f3ca6bafa419322a4aa97f88e6aaecf5309e",
+   "pdf_sha256": "ec7e16ecf4a1f2539cf17334d223687fe0bd3e91e7e39f717a2a95e56df35cfc",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.0484
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "fe08618993fc9dca586a13e8271b6d4124e3b20111c26ca0737c98007ba19783",
+   "pdf_sha256": "d362735971277118d48ac13f95eebea469dd78b59f430c63da49b21141686afb",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.0864
+   ]
+  }
+ },
+ "9.2.6-2": {
+  "original": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "7f01411f51a9e2b2950dffccff59af705b2b55f92ea02f108e3b4253035c6a0d",
+   "pdf_sha256": "f37b7a1097cee08ff3185d49631919b20eda17feed4ac62846ddaaa4cf333de9",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    0.9489
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "6611069a666e7b737caee15707a976557aabc91d382b01d9f4917d1bb04a4376",
+   "pdf_sha256": "33845ce9038a5b8b9d74cce64d92fa446096c2e54be49b1af774139f7269065e",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    0.9675
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "d95c5575386fef988e3d4d493066c676ffae6485fac8381263f2bc47dabc0601",
+   "pdf_sha256": "57d6d279b5661a52670260a593fce92b78119372d8249b490fcde21c4bd20677",
+   "risk": [
+    [
+     "J8",
+     0.3
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    0.9489
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "27e460c35b59622802459bb89b00536f8cb75891114839c7896426118a72b479",
+   "pdf_sha256": "92fb9ed77810985b8bdbf8541f5e5b02134cf872ecf462143fd4b60ce5fbe5b0",
+   "risk": [
+    [
+     "J8",
+     0.3
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    0.9675
+   ]
+  }
+ },
+ "10.2.6": {
+  "original": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "67f3debb5e347801ff307b5e04efe74b76696aab839d44ab184782dbb39bd56a",
+   "pdf_sha256": "c325a739288f3a4bfe482ac4f175a387c383a383857cadb443d81f14d0071b0b",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.2071
+   ]
+  },
+  "optimized": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "486129eb9707f1c08df0f241c47283227232383c7245351defb5438c6bc4e21e",
+   "pdf_sha256": "e2aedf407a134596f9b9f4ff33818d3763844de3dc082d526cbbc2ceba78f3d8",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.3672
+   ]
+  },
+  "before": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "96d25f97d4f93f60a9019ecbdfef38720cf807c4d13be05122d62ca89bdf5318",
+   "pdf_sha256": "206b18e2ab4827dbc93b620420242f1fcb6ae63dd917675777ee4bd38681acdd",
+   "risk": [
+    [
+     "D4",
+     -3.9
+    ],
+    [
+     "J8",
+     0.1
+    ],
+    [
+     "J9",
+     -0.0
+    ],
+    [
+     "E24",
+     -0.1
+    ]
+   ],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.2071
+   ]
+  },
+  "filled": {
+   "ok": true,
+   "pages": 1,
+   "missing": {},
+   "extra": {},
+   "xlsx_sha256": "acca52e861d9bc54532de61ed3e4f767314f32c56a40f932119ba5b4eb772f42",
+   "pdf_sha256": "a4dc9cc87181b1df1ce1364105c6f7f65582464adcdb6067f0c1b47107bcbbc1",
+   "risk": [],
+   "overlap": [],
+   "outside": [],
+   "page_text": [
+    true
+   ],
+   "growth": [
+    1.3672
+   ]
+  }
+ }
+}

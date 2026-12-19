@@ -1,0 +1,25 @@
+{
+  "bound_to": "experiments\\EXP-001-DB33-1192\\output-r3\\5.0.6.xlsx",
+  "reference_pdf": "experiments\\EXP-001-DB33-1192\\preview\\5.0.6.pdf",
+  "build": {
+    "path": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\probes-final\\model\\001-5.0.6.xlsx",
+    "sha256": "046e953ad7031b5e2a8e37b6eee38aaa8526c96d363dfd70c1460ceaf6bcabfb",
+    "sheets": [
+      {
+        "name": "表5.0.6",
+        "rows": 28,
+        "columns": 9,
+        "objects": 0,
+        "merges_crossing_breaks": 0
+      }
+    ]
+  },
+  "checks": {
+    "values": true,
+    "merges": true,
+    "borders": true,
+    "heights": false,
+    "breaks": true,
+    "area": true
+  }
+}

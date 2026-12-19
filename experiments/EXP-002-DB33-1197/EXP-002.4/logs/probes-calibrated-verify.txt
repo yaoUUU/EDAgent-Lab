@@ -1,0 +1,8 @@
+001-5.0.6 height_max_delta_pt=6.03961325396e-14
+001-5.0.6 {'values': True, 'merges': True, 'borders': True, 'heights': True, 'breaks': True, 'area': True, 'printed_objects': True} True {} {}
+0022-4.2.5 height_max_delta_pt=1.7763568394e-14
+0022-4.2.5 {'values': True, 'merges': True, 'borders': True, 'heights': True, 'breaks': True, 'area': True, 'printed_objects': True} True {} {}
+0023-5.10.5 height_max_delta_pt=9.23705556488e-14
+0023-5.10.5 {'values': True, 'merges': True, 'borders': True, 'heights': True, 'breaks': True, 'area': True, 'printed_objects': True} True {} {}
+1192-3.0.1-body {'candidate_characters': True} True {} {}
+1197-4.4.5-body {'candidate_characters': True} True {} {}

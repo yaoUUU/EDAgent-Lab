@@ -1,0 +1,20 @@
+test_cli (test_exp001.Experiment.test_cli) ... ok
+test_delivery (test_exp001.Experiment.test_delivery) ... ok
+test_full_scan (test_exp001.Experiment.test_full_scan) ... ok
+test_join (test_exp001.Experiment.test_join) ... ok
+test_known_faults (test_exp001.Experiment.test_known_faults) ... ok
+test_non_fixture_grid (test_exp001.Experiment.test_non_fixture_grid) ... ok
+test_pdf_source_and_grid (test_exp001.Experiment.test_pdf_source_and_grid) ... ok
+test_accepted_files_and_prints (test_exp0023.AcceptedTransferTests.test_accepted_files_and_prints) ... ok
+test_positions_and_space_replay (test_exp0023.AcceptedTransferTests.test_positions_and_space_replay) ... ok
+test_accepted_replay (test_space.SpaceTests.test_accepted_replay) ... ok
+test_print_reject_wrong_reference (test_space.SpaceTests.test_print_reject_wrong_reference) ... ok
+test_reject_existing_destination_and_wrong_input (test_space.SpaceTests.test_reject_existing_destination_and_wrong_input) ... ok
+test_shared_budget_and_merge (test_space.SpaceTests.test_shared_budget_and_merge) ... ok
+test_fragment_to_workbook_and_space (test_template_tools.StaticTemplateTests.test_fragment_to_workbook_and_space) ... ok
+test_invalid_grid_or_output_rejected (test_template_tools.StaticTemplateTests.test_invalid_grid_or_output_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 35.771s
+
+OK

@@ -1,0 +1,171 @@
+{
+  "001-5.0.6": {
+    "claim": "model",
+    "checks": {
+      "values": true,
+      "merges": true,
+      "borders": true,
+      "heights": true,
+      "breaks": true,
+      "area": true,
+      "printed_objects": true,
+      "print_frame_within_1pt": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "046e953ad7031b5e2a8e37b6eee38aaa8526c96d363dfd70c1460ceaf6bcabfb",
+      "pdf_sha256": "379135bf79bd8d93665cb347426ba88731e5289311826db56f3886ad516abd83",
+      "page_text": true
+    },
+    "geometry": {
+      "reference": [
+        [
+          83.304,
+          107.05999999999995,
+          511.18,
+          649.18
+        ]
+      ],
+      "actual": [
+        [
+          83.304,
+          107.05999999999995,
+          511.18,
+          649.18
+        ]
+      ],
+      "max_delta_pt": 0.0
+    }
+  },
+  "0022-4.2.5": {
+    "claim": "model",
+    "checks": {
+      "values": true,
+      "merges": true,
+      "borders": true,
+      "heights": true,
+      "breaks": true,
+      "area": true,
+      "printed_objects": true,
+      "print_frame_within_1pt": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "efd8720bf950b1e1f8577ec96c571e0b806267e0b3e8ae9b5c77fd5ba8a83d19",
+      "pdf_sha256": "4d3b012ff085c3e2b41947d8718b0d86cc46ab17ac36bdb04cb1c9b13d33fe16",
+      "page_text": true
+    },
+    "geometry": {
+      "reference": [
+        [
+          83.184,
+          113.17999999999995,
+          511.18,
+          597.55
+        ]
+      ],
+      "actual": [
+        [
+          83.184,
+          113.17999999999995,
+          511.18,
+          597.55
+        ]
+      ],
+      "max_delta_pt": 0.0
+    }
+  },
+  "0023-5.10.5": {
+    "claim": "model",
+    "checks": {
+      "values": true,
+      "merges": true,
+      "borders": true,
+      "heights": true,
+      "breaks": true,
+      "area": true,
+      "printed_objects": true,
+      "print_frame_within_1pt": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 2,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "5f9cb3f56662cab2c208852968b412f1ce738acf8b1b035a62bdf6b19ca6d52f",
+      "pdf_sha256": "f548739a2521db5d84c210f0980dc9ff2c097bef6662eff62628e98773e1eb93",
+      "page_text": true
+    },
+    "geometry": {
+      "reference": [
+        [
+          83.184,
+          113.17999999999995,
+          511.18,
+          728.98
+        ],
+        [
+          83.184,
+          71.99999999999989,
+          511.18,
+          689.14
+        ]
+      ],
+      "actual": [
+        [
+          83.184,
+          113.17999999999995,
+          511.18,
+          728.98
+        ],
+        [
+          83.184,
+          71.99999999999989,
+          511.18,
+          689.14
+        ]
+      ],
+      "max_delta_pt": 0.0
+    }
+  },
+  "1192-3.0.1-body": {
+    "claim": "pdf",
+    "checks": {
+      "candidate_characters": true,
+      "printed_a4": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "82d3a43ca85681325d851676dcd76286fd4479134635d9c49d237e7de57a608b",
+      "pdf_sha256": "b7783931b4236f4969725c597fcd4f0a40216152fbcb08c50b8cdeb0171cc91b",
+      "page_text": true
+    },
+    "geometry": null
+  },
+  "1197-4.4.5-body": {
+    "claim": "pdf",
+    "checks": {
+      "candidate_characters": true,
+      "printed_a4": true
+    },
+    "printing": {
+      "ok": true,
+      "pages": 1,
+      "missing": {},
+      "extra": {},
+      "xlsx_sha256": "cf9fd88ce0db8e88ee5d98d08dfedf7a6cdc6578a00e44a42c3838b1e429c0d6",
+      "pdf_sha256": "157fc69585fa44ed7ef36f0e7de6e4ff69a85007465ccffe1275fec9cfb54ca0",
+      "page_text": true
+    },
+    "geometry": null
+  }
+}

@@ -1,0 +1,2 @@
+Validated 15 matching XLSX entries, 23 source previews, 45 Excel PDFs, links and 78 frozen inputs. Elapsed 987.6 s.
+165919 D:\CodeSoft\EDAgent-Lab\experiments\EXP-002-DB33-1197\EXP-002.3\rerun\EXP-002.3-Excel-Templates.zip

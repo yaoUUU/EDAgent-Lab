@@ -1,0 +1,1 @@
+Markdown artifacts resolve; zero new workbooks; frozen snapshots agree.

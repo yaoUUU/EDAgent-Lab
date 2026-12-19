@@ -1,0 +1,2208 @@
+{
+  "version": 1,
+  "sheets": [
+    {
+      "name": "表5.0.6",
+      "X": [
+        83.2173595706619,
+        114.72020833333335,
+        173.70461928571427,
+        218.55,
+        225.16925,
+        270.16332569444444,
+        336.2303366666667,
+        385.09857571428574,
+        448.71999125,
+        509.3464660107335
+      ],
+      "Y": [
+        0,
+        21.0,
+        36.0,
+        60.4,
+        81.9,
+        103.5,
+        127.6,
+        151.54999999999998,
+        173.29999999999998,
+        194.89999999999998,
+        216.59999999999997,
+        238.44999999999996,
+        260.04999999999995,
+        281.74999999999994,
+        303.59999999999997,
+        325.29999999999995,
+        347.34999999999997,
+        369.7,
+        391.4,
+        413.25,
+        434.85,
+        456.55,
+        478.3,
+        500.90000000000003,
+        521.6500000000001,
+        534.0500000000001,
+        545.7,
+        563.6500000000001,
+        581.95
+      ],
+      "layout": [
+        {
+          "i": 0,
+          "j": 0,
+          "p": 9,
+          "q": 1,
+          "s": "表 5.0.6  分项工程质量验收记录",
+          "align": "center",
+          "size": 10.5,
+          "edges": {},
+          "bold": false,
+          "font": "黑体"
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "p": 9,
+          "q": 2,
+          "s": "编号：□□-□□-□□-000(0)",
+          "align": "right",
+          "size": 9.0,
+          "edges": {},
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "p": 2,
+          "q": 3,
+          "s": "单位(子单位)\n工程名称",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "medium",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 2,
+          "p": 5,
+          "q": 3,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "medium",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 2,
+          "p": 6,
+          "q": 3,
+          "s": "分部(子分部)\n工程名称",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "medium",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 6,
+          "j": 2,
+          "p": 9,
+          "q": 3,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "medium",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 3,
+          "p": 2,
+          "q": 4,
+          "s": "分项工程数量",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 3,
+          "p": 5,
+          "q": 4,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 3,
+          "p": 6,
+          "q": 4,
+          "s": "检验批数量",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 6,
+          "j": 3,
+          "p": 9,
+          "q": 4,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 4,
+          "p": 2,
+          "q": 5,
+          "s": "施工单位",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 4,
+          "p": 5,
+          "q": 5,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 4,
+          "p": 6,
+          "q": 5,
+          "s": "项目负责人",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 6,
+          "j": 4,
+          "p": 7,
+          "q": 5,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 4,
+          "p": 8,
+          "q": 5,
+          "s": "项目技术负责人",
+          "align": "center",
+          "size": 8.5,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 8,
+          "j": 4,
+          "p": 9,
+          "q": 5,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 5,
+          "p": 2,
+          "q": 6,
+          "s": "分包单位",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 5,
+          "p": 5,
+          "q": 6,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 5,
+          "p": 6,
+          "q": 6,
+          "s": "分包单位\n项目负责人",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 6,
+          "j": 5,
+          "p": 7,
+          "q": 6,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 5,
+          "p": 8,
+          "q": 6,
+          "s": "分包内容",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 8,
+          "j": 5,
+          "p": 9,
+          "q": 6,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 6,
+          "p": 1,
+          "q": 7,
+          "s": "序号",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 6,
+          "p": 2,
+          "q": 7,
+          "s": "检验批名称",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 6,
+          "p": 3,
+          "q": 7,
+          "s": "检验批\n容量",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 6,
+          "p": 5,
+          "q": 7,
+          "s": "部位/区段",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 6,
+          "p": 7,
+          "q": 7,
+          "s": "施工单位检验结果",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 6,
+          "p": 9,
+          "q": 7,
+          "s": "监理单位验收结论",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 7,
+          "p": 1,
+          "q": 8,
+          "s": "1",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 7,
+          "p": 2,
+          "q": 8,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 7,
+          "p": 3,
+          "q": 8,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 7,
+          "p": 5,
+          "q": 8,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 7,
+          "p": 7,
+          "q": 8,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 7,
+          "p": 9,
+          "q": 8,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 8,
+          "p": 1,
+          "q": 9,
+          "s": "2",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 8,
+          "p": 2,
+          "q": 9,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 8,
+          "p": 3,
+          "q": 9,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 8,
+          "p": 5,
+          "q": 9,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 8,
+          "p": 7,
+          "q": 9,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 8,
+          "p": 9,
+          "q": 9,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 9,
+          "p": 1,
+          "q": 10,
+          "s": "3",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 9,
+          "p": 2,
+          "q": 10,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 9,
+          "p": 3,
+          "q": 10,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 9,
+          "p": 5,
+          "q": 10,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 9,
+          "p": 7,
+          "q": 10,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 9,
+          "p": 9,
+          "q": 10,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 10,
+          "p": 1,
+          "q": 11,
+          "s": "4",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 10,
+          "p": 2,
+          "q": 11,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 10,
+          "p": 3,
+          "q": 11,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 10,
+          "p": 5,
+          "q": 11,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 10,
+          "p": 7,
+          "q": 11,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 10,
+          "p": 9,
+          "q": 11,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 11,
+          "p": 1,
+          "q": 12,
+          "s": "5",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 11,
+          "p": 2,
+          "q": 12,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 11,
+          "p": 3,
+          "q": 12,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 11,
+          "p": 5,
+          "q": 12,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 11,
+          "p": 7,
+          "q": 12,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 11,
+          "p": 9,
+          "q": 12,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 12,
+          "p": 1,
+          "q": 13,
+          "s": "6",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 12,
+          "p": 2,
+          "q": 13,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 12,
+          "p": 3,
+          "q": 13,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 12,
+          "p": 5,
+          "q": 13,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 12,
+          "p": 7,
+          "q": 13,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 12,
+          "p": 9,
+          "q": 13,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 13,
+          "p": 1,
+          "q": 14,
+          "s": "7",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 13,
+          "p": 2,
+          "q": 14,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 13,
+          "p": 3,
+          "q": 14,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 13,
+          "p": 5,
+          "q": 14,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 13,
+          "p": 7,
+          "q": 14,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 13,
+          "p": 9,
+          "q": 14,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 14,
+          "p": 1,
+          "q": 15,
+          "s": "8",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 14,
+          "p": 2,
+          "q": 15,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 14,
+          "p": 3,
+          "q": 15,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 14,
+          "p": 5,
+          "q": 15,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 14,
+          "p": 7,
+          "q": 15,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 14,
+          "p": 9,
+          "q": 15,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 15,
+          "p": 1,
+          "q": 16,
+          "s": "9",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 15,
+          "p": 2,
+          "q": 16,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 15,
+          "p": 3,
+          "q": 16,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 15,
+          "p": 5,
+          "q": 16,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 15,
+          "p": 7,
+          "q": 16,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 15,
+          "p": 9,
+          "q": 16,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 16,
+          "p": 1,
+          "q": 17,
+          "s": "10",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 16,
+          "p": 2,
+          "q": 17,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 16,
+          "p": 3,
+          "q": 17,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 16,
+          "p": 5,
+          "q": 17,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 16,
+          "p": 7,
+          "q": 17,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 16,
+          "p": 9,
+          "q": 17,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 17,
+          "p": 1,
+          "q": 18,
+          "s": "11",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 17,
+          "p": 2,
+          "q": 18,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 17,
+          "p": 3,
+          "q": 18,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 17,
+          "p": 5,
+          "q": 18,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 17,
+          "p": 7,
+          "q": 18,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 17,
+          "p": 9,
+          "q": 18,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 18,
+          "p": 1,
+          "q": 19,
+          "s": "12",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 18,
+          "p": 2,
+          "q": 19,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 18,
+          "p": 3,
+          "q": 19,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 18,
+          "p": 5,
+          "q": 19,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 18,
+          "p": 7,
+          "q": 19,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 18,
+          "p": 9,
+          "q": 19,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 19,
+          "p": 1,
+          "q": 20,
+          "s": "13",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 19,
+          "p": 2,
+          "q": 20,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 19,
+          "p": 3,
+          "q": 20,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 19,
+          "p": 5,
+          "q": 20,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 19,
+          "p": 7,
+          "q": 20,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 19,
+          "p": 9,
+          "q": 20,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 20,
+          "p": 1,
+          "q": 21,
+          "s": "14",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 20,
+          "p": 2,
+          "q": 21,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 20,
+          "p": 3,
+          "q": 21,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 20,
+          "p": 5,
+          "q": 21,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 20,
+          "p": 7,
+          "q": 21,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 20,
+          "p": 9,
+          "q": 21,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 21,
+          "p": 1,
+          "q": 22,
+          "s": "15",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 1,
+          "j": 21,
+          "p": 2,
+          "q": 22,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 2,
+          "j": 21,
+          "p": 3,
+          "q": 22,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 3,
+          "j": 21,
+          "p": 5,
+          "q": 22,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 5,
+          "j": 21,
+          "p": 7,
+          "q": 22,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 7,
+          "j": 21,
+          "p": 9,
+          "q": 22,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 22,
+          "p": 9,
+          "q": 23,
+          "s": "说明：",
+          "align": "left",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "medium",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 23,
+          "p": 4,
+          "q": 26,
+          "s": "施工单位\n检查结果",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "j": 23,
+          "p": 9,
+          "q": 24,
+          "s": "",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "j": 24,
+          "p": 9,
+          "q": 25,
+          "s": "项目专业技术负责人：",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "j": 25,
+          "p": 9,
+          "q": 26,
+          "s": "年   月   日",
+          "align": "right",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "B": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 0,
+          "j": 26,
+          "p": 4,
+          "q": 28,
+          "s": "监理单位\n(建设单位)\n验收结论",
+          "align": "center",
+          "size": 9.0,
+          "edges": {
+            "L": "medium",
+            "R": "thin",
+            "T": "thin",
+            "B": "medium"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "j": 26,
+          "p": 9,
+          "q": 27,
+          "s": "专业监理工程师或建设单位专业工程师：",
+          "align": "left",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "T": "thin"
+          },
+          "bold": false,
+          "font": "宋体"
+        },
+        {
+          "i": 4,
+          "j": 27,
+          "p": 9,
+          "q": 28,
+          "s": "年   月   日",
+          "align": "right",
+          "size": 9.0,
+          "edges": {
+            "L": "thin",
+            "R": "medium",
+            "B": "medium"
+          },
+          "bold": false,
+          "font": "宋体"
+        }
+      ],
+      "breaks": [],
+      "offset": 0,
+      "frame": [
+        2,
+        28
+      ],
+      "column_widths": [
+        5.25,
+        9.8125,
+        7.5,
+        1.125,
+        7.5,
+        11.0,
+        8.125,
+        10.625,
+        10.0625
+      ],
+      "print": {
+        "paper": "A4",
+        "orientation": "portrait",
+        "scale": 98,
+        "center_horizontal": true,
+        "margins_pt": {
+          "left": 60,
+          "right": 60,
+          "top": 72,
+          "bottom": 60
+        }
+      }
+    }
+  ]
+}

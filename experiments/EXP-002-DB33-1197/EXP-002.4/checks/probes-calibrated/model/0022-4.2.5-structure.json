@@ -1,0 +1,24 @@
+{
+  "bound_to": "benchmarks\\exp0022\\accepted\\4.2.5.xlsx",
+  "build": {
+    "path": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\probes-calibrated\\model\\0022-4.2.5.xlsx",
+    "sha256": "578fbb2a45aeea7e52b1d33b1e79e697cbcfffac5ccc02eb5051cde69c7765e1",
+    "sheets": [
+      {
+        "name": "表4.2.5",
+        "rows": 19,
+        "columns": 13,
+        "objects": 0,
+        "merges_crossing_breaks": 0
+      }
+    ]
+  },
+  "checks": {
+    "values": true,
+    "merges": true,
+    "borders": true,
+    "heights": false,
+    "breaks": true,
+    "area": true
+  }
+}

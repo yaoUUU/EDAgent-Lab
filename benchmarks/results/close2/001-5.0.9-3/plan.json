@@ -1,0 +1,35 @@
+{
+  "sha256": "c120060ae1dd26d3aedc56b2d55b0388652cbb083a881addb5dc3b37aaeb4fee",
+  "sheets": [
+    {
+      "name": "表5.0.9-3",
+      "samples": {
+        "B4": "基础验槽照片",
+        "B6": "基础验槽照片"
+      },
+      "fields": [
+        {
+          "ref": "B4",
+          "role": "图名",
+          "start": 4,
+          "end": 4,
+          "old": 23.2,
+          "target": 27,
+          "new": 23.2,
+          "review": true
+        },
+        {
+          "ref": "B6",
+          "role": "图名",
+          "start": 6,
+          "end": 6,
+          "old": 23.35,
+          "target": 27,
+          "new": 23.35,
+          "review": true
+        }
+      ],
+      "changes": {}
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "sha256": "578627384d0a4825ba60a038bfccf6ec56ac2a5e21c80129d4678e0011ab8443",
+  "sheets": [
+    {
+      "name": "表4.2.5",
+      "samples": {
+        "D3": "滨江科创园一期综合楼",
+        "D4": "浙江海澜城市建设工程集团有限公司",
+        "D6": "专项施工方案",
+        "D16": "检查结果符合要求\n专业工长或施工员：陈峰\n项目专业质量检查员：王宁",
+        "D17": "2026 年  6 月  8 日",
+        "D18": "同意验收\n专业监理工程师或建设单位专业工程师：周晨",
+        "D19": "2026 年  6 月  8 日",
+        "I4": "李明",
+        "I6": "设计文件及验收标准",
+        "M4": "30处",
+        "M5": "二区基础",
+        "H8": "3/3",
+        "J8": "181、185 kPa\n现场复核",
+        "L8": "合格",
+        "H9": "3/3",
+        "J9": "复核记录\n符合要求",
+        "L9": "合格",
+        "H10": "3/3",
+        "J10": "已复核",
+        "L10": "合格",
+        "H11": "3/3",
+        "J11": "已复核",
+        "L11": "合格",
+        "H12": "3/3",
+        "J12": "已复核",
+        "L12": "合格",
+        "H13": "3/3",
+        "J13": "已复核",
+        "L13": "合格",
+        "H14": "3/3",
+        "J14": "已复核",
+        "L14": "合格",
+        "H15": "3/3",
+        "J15": "已复核",
+        "L15": "合格"
+      },
+      "fields": [
+        {
+          "ref": "D3",
+          "role": "单位（子单位）工程名称",
+          "start": 3,
+          "end": 3,
+          "old": 27.85,
+          "target": 27,
+          "new": 27.85,
+          "review": false
+        },
+        {
+          "ref": "D4",
+          "role": "施工单位",
+          "start": 4,
+          "end": 4,
+          "old": 31.6,
+          "target": 29,
+          "new": 31.6,
+          "review": false
+        },
+        {
+          "ref": "D6",
+          "role": "施工依据",
+          "start": 6,
+          "end": 6,
+          "old": 31.9,
+          "target": 18,
+          "new": 31.9,
+          "review": false
+        },
+        {
+          "ref": "D16",
+          "role": "施工检查及签字",
+          "start": 16,
+          "end": 16,
+          "old": 63.2,
+          "target": 42,
+          "new": 63.2,
+          "review": false
+        },
+        {
+          "ref": "D17",
+          "role": "日期",
+          "start": 17,
+          "end": 17,
+          "old": 14.2,
+          "target": 17,
+          "new": 17.2,
+          "review": false
+        },
+        {
+          "ref": "D18",
+          "role": "监理验收结论及签字",
+          "start": 18,
+          "end": 18,
+          "old": 58.45,
+          "target": 29,
+          "new": 58.45,
+          "review": false
+        },
+        {
+          "ref": "D19",
+          "role": "日期",
+          "start": 19,
+          "end": 19,
+          "old": 14.35,
+          "target": 17,
+          "new": 16.6,
+          "review": false
+        },
+        {
+          "ref": "I4",
+          "role": "项目负责人",
+          "start": 4,
+          "end": 4,
+          "old": 31.6,
+          "target": 17,
+          "new": 31.6,
+          "review": false
+        },
+        {
+          "ref": "I6",
+          "role": "验收依据",
+          "start": 6,
+          "end": 6,
+          "old": 31.9,
+          "target": 18,
+          "new": 31.9,
+          "review": false
+        },
+        {
+          "ref": "M4",
+          "role": "检验批容量",
+          "start": 4,
+          "end": 4,
+          "old": 31.6,
+          "target": 18,
+          "new": 31.6,
+          "review": false
+        },
+        {
+          "ref": "M5",
+          "role": "检验批部位",
+          "start": 5,
+          "end": 5,
+          "old": 30.7,
+          "target": 21,
+          "new": 30.7,
+          "review": false
+        },
+        {
+          "ref": "H8",
+          "role": "抽样数量",
+          "start": 8,
+          "end": 8,
+          "old": 21.4,
+          "target": 17,
+          "new": 28.9,
+          "review": false
+        },
+        {
+          "ref": "J8",
+          "role": "实测及检查记录",
+          "start": 8,
+          "end": 8,
+          "old": 21.4,
+          "target": 29,
+          "new": 28.9,
+          "review": false
+        },
+        {
+          "ref": "L8",
+          "role": "检查结果",
+          "start": 8,
+          "end": 8,
+          "old": 21.4,
+          "target": 18,
+          "new": 28.9,
+          "review": false
+        },
+        {
+          "ref": "H9",
+          "role": "抽样数量",
+          "start": 9,
+          "end": 9,
+          "old": 21.3,
+          "target": 17,
+          "new": 28.8,
+          "review": false
+        },
+        {
+          "ref": "J9",
+          "role": "检查记录",
+          "start": 9,
+          "end": 9,
+          "old": 21.3,
+          "target": 29,
+          "new": 28.8,
+          "review": false
+        },
+        {
+          "ref": "L9",
+          "role": "检查结果",
+          "start": 9,
+          "end": 9,
+          "old": 21.3,
+          "target": 18,
+          "new": 28.8,
+          "review": false
+        },
+        {
+          "ref": "H10",
+          "role": "抽样数量",
+          "start": 10,
+          "end": 10,
+          "old": 21.4,
+          "target": 17,
+          "new": 21.4,
+          "review": false
+        },
+        {
+          "ref": "J10",
+          "role": "检查记录",
+          "start": 10,
+          "end": 10,
+          "old": 21.4,
+          "target": 19.5,
+          "new": 21.4,
+          "review": false
+        },
+        {
+          "ref": "L10",
+          "role": "检查结果",
+          "start": 10,
+          "end": 10,
+          "old": 21.4,
+          "target": 18,
+          "new": 21.4,
+          "review": false
+        },
+        {
+          "ref": "H11",
+          "role": "抽样数量",
+          "start": 11,
+          "end": 11,
+          "old": 21.3,
+          "target": 17,
+          "new": 21.3,
+          "review": false
+        },
+        {
+          "ref": "J11",
+          "role": "检查记录",
+          "start": 11,
+          "end": 11,
+          "old": 21.3,
+          "target": 19.5,
+          "new": 21.3,
+          "review": false
+        },
+        {
+          "ref": "L11",
+          "role": "检查结果",
+          "start": 11,
+          "end": 11,
+          "old": 21.3,
+          "target": 18,
+          "new": 21.3,
+          "review": false
+        },
+        {
+          "ref": "H12",
+          "role": "抽样数量",
+          "start": 12,
+          "end": 12,
+          "old": 21.4,
+          "target": 17,
+          "new": 21.4,
+          "review": false
+        },
+        {
+          "ref": "J12",
+          "role": "检查记录",
+          "start": 12,
+          "end": 12,
+          "old": 21.4,
+          "target": 19.5,
+          "new": 21.4,
+          "review": false
+        },
+        {
+          "ref": "L12",
+          "role": "检查结果",
+          "start": 12,
+          "end": 12,
+          "old": 21.4,
+          "target": 18,
+          "new": 21.4,
+          "review": false
+        },
+        {
+          "ref": "H13",
+          "role": "抽样数量",
+          "start": 13,
+          "end": 13,
+          "old": 21.3,
+          "target": 17,
+          "new": 21.3,
+          "review": false
+        },
+        {
+          "ref": "J13",
+          "role": "检查记录",
+          "start": 13,
+          "end": 13,
+          "old": 21.3,
+          "target": 19.5,
+          "new": 21.3,
+          "review": false
+        },
+        {
+          "ref": "L13",
+          "role": "检查结果",
+          "start": 13,
+          "end": 13,
+          "old": 21.3,
+          "target": 18,
+          "new": 21.3,
+          "review": false
+        },
+        {
+          "ref": "H14",
+          "role": "抽样数量",
+          "start": 14,
+          "end": 14,
+          "old": 21.5,
+          "target": 17,
+          "new": 21.5,
+          "review": false
+        },
+        {
+          "ref": "J14",
+          "role": "检查记录",
+          "start": 14,
+          "end": 14,
+          "old": 21.5,
+          "target": 19.5,
+          "new": 21.5,
+          "review": false
+        },
+        {
+          "ref": "L14",
+          "role": "检查结果",
+          "start": 14,
+          "end": 14,
+          "old": 21.5,
+          "target": 18,
+          "new": 21.5,
+          "review": false
+        },
+        {
+          "ref": "H15",
+          "role": "抽样数量",
+          "start": 15,
+          "end": 15,
+          "old": 21.3,
+          "target": 17,
+          "new": 21.3,
+          "review": false
+        },
+        {
+          "ref": "J15",
+          "role": "检查记录",
+          "start": 15,
+          "end": 15,
+          "old": 21.3,
+          "target": 19.5,
+          "new": 21.3,
+          "review": false
+        },
+        {
+          "ref": "L15",
+          "role": "检查结果",
+          "start": 15,
+          "end": 15,
+          "old": 21.3,
+          "target": 18,
+          "new": 21.3,
+          "review": false
+        }
+      ],
+      "changes": {
+        "8": 28.9,
+        "9": 28.8,
+        "17": 17.2,
+        "19": 16.6
+      }
+    }
+  ]
+}

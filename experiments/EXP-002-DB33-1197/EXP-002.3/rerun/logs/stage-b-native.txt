@@ -1,0 +1,62 @@
+Inspect result written to file: baseline/base/4.4.5.xlsx.inspect.ndjson
+4.4.5 {"kind":"sheet","id":"ws/6hj7ye","name":"表4.4.5","index":0,"range":"A1:L18","address":"A1:L18"}
+Inspect result written to file: baseline/base/4.8.5.xlsx.inspect.ndjson
+4.8.5 {"kind":"sheet","id":"ws/zkjyjz","name":"表4.8.5","index":0,"range":"A1:M24","address":"A1:M24"}
+Inspect result written to file: baseline/base/4.12.5.xlsx.inspect.ndjson
+4.12.5 {"kind":"sheet","id":"ws/fbj8y2","name":"表4.12.5","index":0,"range":"A1:M26","address":"A1:M26"}
+Inspect result written to file: baseline/base/5.2.4-1.xlsx.inspect.ndjson
+5.2.4-1 {"kind":"sheet","id":"ws/c7h2z6","name":"表5.2.4-1","index":0,"range":"A1:O31","address":"A1:O31"}
+Inspect result written to file: baseline/base/5.10.5.xlsx.inspect.ndjson
+5.10.5 {"kind":"sheet","id":"ws/aejec0","name":"表5.10.5","index":0,"range":"A1:P38","address":"A1:P38"}
+Inspect result written to file: baseline/base/6.3.5-4.xlsx.inspect.ndjson
+6.3.5-4 {"kind":"sheet","id":"ws/om1xdx","name":"表6.3.5-4","index":0,"range":"A1:M21","address":"A1:M21"}
+Inspect result written to file: baseline/base/6.4.4.xlsx.inspect.ndjson
+6.4.4 {"kind":"sheet","id":"ws/lr5vq7","name":"表6.4.4","index":0,"range":"A1:M23","address":"A1:M23"}
+Inspect result written to file: baseline/base/7.3.4-.2.xlsx.inspect.ndjson
+7.3.4-.2 {"kind":"sheet","id":"ws/am3cfz","name":"表7.3.4-.2","index":0,"range":"A1:M23","address":"A1:M23"}
+Inspect result written to file: baseline/base/7.7.7-1.xlsx.inspect.ndjson
+7.7.7-1 {"kind":"sheet","id":"ws/bs5wh8","name":"表7.7.7-1","index":0,"range":"A1:P24","address":"A1:P24"}
+Inspect result written to file: baseline/base/7.10.7-2.xlsx.inspect.ndjson
+7.10.7-2 {"kind":"sheet","id":"ws/hqhg94","name":"表7.10.7-2","index":0,"range":"A1:M16","address":"A1:M16"}
+Inspect result written to file: baseline/base/8.2.16-5.xlsx.inspect.ndjson
+8.2.16-5 {"kind":"sheet","id":"ws/kum389","name":"表8.2.16-5","index":0,"range":"A1:M14","address":"A1:M14"}
+Inspect result written to file: baseline/base/8.3.10.xlsx.inspect.ndjson
+8.3.10 {"kind":"sheet","id":"ws/m07b2d","name":"表8.3.10","index":0,"range":"A1:M16","address":"A1:M16"}
+Inspect result written to file: baseline/base/9.3.6-1.xlsx.inspect.ndjson
+9.3.6-1 {"kind":"sheet","id":"ws/3q1mp3","name":"表9.3.6-1","index":0,"range":"A1:L16","address":"A1:L16"}
+Inspect result written to file: baseline/base/9.5.5-2.xlsx.inspect.ndjson
+9.5.5-2 {"kind":"sheet","id":"ws/9wk8fe","name":"表9.5.5-2","index":0,"range":"A1:M21","address":"A1:M21"}
+Inspect result written to file: baseline/base/10.3.5.xlsx.inspect.ndjson
+10.3.5 {"kind":"sheet","id":"ws/mlkfdv","name":"表10.3.5","index":0,"range":"A1:M26","address":"A1:M26"}
+2026-12-19T14:34:39.3984101+08:00 Excel 16.0 Microsoft Print to PDF 在 Ne01:
+4.4.5 $A$1:$M$18 426
+edit 4.4.5 1 $I$6 OK
+4.8.5 $A$1:$N$24 426
+edit 4.8.5 1 $J$6 OK
+4.12.5 $A$1:$M$26 426
+edit 4.12.5 1 $I$6 OK
+5.2.4-1 $A$1:$P$31 426.375
+edit 5.2.4-1 1 $A$20 OK
+5.10.5 $A$1:$Q$38 426
+edit 5.10.5 1 $A$20 OK
+6.3.5-4 $A$1:$N$21 426
+edit 6.3.5-4 1 $J$6 OK
+6.4.4 $A$1:$N$23 426
+edit 6.4.4 1 $J$6 OK
+7.3.4-.2 $A$1:$N$23 426
+edit 7.3.4-.2 1 $J$6 OK
+7.7.7-1 $A$1:$Q$24 426
+edit 7.7.7-1 1 $E$3 OK
+7.10.7-2 $A$1:$N$16 426
+edit 7.10.7-2 1 $J$6 OK
+8.2.16-5 $A$1:$N$14 411
+edit 8.2.16-5 1 $J$6 OK
+8.3.10 $A$1:$N$16 426
+edit 8.3.10 1 $J$6 OK
+9.3.6-1 $A$1:$M$16 426
+edit 9.3.6-1 1 $I$6 OK
+9.5.5-2 $A$1:$N$21 426
+edit 9.5.5-2 1 $J$6 OK
+10.3.5 $A$1:$N$26 426.375
+edit 10.3.5 1 $J$6 OK
+2026-12-19T14:34:52.2716668+08:00

@@ -1,0 +1,93 @@
+{
+  "4.4.5": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "4.8.5": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "4.12.5": {
+    "figures": {},
+    "mixed_red": [
+      {
+        "ref": "A1",
+        "start": 17,
+        "length": 1
+      }
+    ]
+  },
+  "5.2.4-1": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "5.10.5": {
+    "figures": {
+      "C20": {
+        "path": "preview/source/objects/5.10.5-68-1.png",
+        "physical_page": 68,
+        "box": [
+          149.4,
+          74.75,
+          216.10000000000002,
+          163.70000000000005
+        ],
+        "width": 66.70000000000002,
+        "height": 88.95000000000005,
+        "end": "H20"
+      }
+    },
+    "mixed_red": [
+      {
+        "ref": "I19",
+        "start": 1,
+        "length": 7
+      },
+      {
+        "ref": "I20",
+        "start": 1,
+        "length": 7
+      }
+    ]
+  },
+  "6.3.5-4": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "6.4.4": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "7.3.4-.2": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "7.7.7-1": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "7.10.7-2": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "8.2.16-5": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "8.3.10": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "9.3.6-1": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "9.5.5-2": {
+    "figures": {},
+    "mixed_red": []
+  },
+  "10.3.5": {
+    "figures": {},
+    "mixed_red": []
+  }
+}

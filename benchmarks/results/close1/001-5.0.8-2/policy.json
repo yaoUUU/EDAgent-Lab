@@ -1,0 +1,53 @@
+{
+  "sha256": "42727d58de833c6b2f73af2ed2195ab5c55737268e8bfc0bd9c22036fcd58447",
+  "sheets": {
+    "表5.0.8-2": {
+      "fields": [
+        {
+          "right_of": "工程名称",
+          "role": "工程名称",
+          "sample": "滨江科创园一期综合楼",
+          "target": 27,
+          "priority": 1
+        }
+      ],
+      "budgets": [
+        0
+      ],
+      "step": 0.75,
+      "tolerance": 0.8
+    },
+    "表5.0.8-2(续1)": {
+      "fields": [
+        {
+          "right_of": "工程名称",
+          "role": "工程名称",
+          "sample": "滨江科创园一期综合楼",
+          "target": 27,
+          "priority": 1
+        }
+      ],
+      "budgets": [
+        0
+      ],
+      "step": 0.75,
+      "tolerance": 0.8
+    },
+    "表5.0.8-2(续2)": {
+      "fields": [
+        {
+          "right_of": "工程名称",
+          "role": "工程名称",
+          "sample": "滨江科创园一期综合楼",
+          "target": 27,
+          "priority": 1
+        }
+      ],
+      "budgets": [
+        0
+      ],
+      "step": 0.75,
+      "tolerance": 0.8
+    }
+  }
+}

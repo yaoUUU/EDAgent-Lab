@@ -1,0 +1,1 @@
+{"errors": ["红字丢失"], "printed": {"ok": true, "pages": 1, "missing": {}, "extra": {}, "xlsx_sha256": "9105075b76aede2506755e60edc57df1ad743c4fdf5ee4ca9d3a51a7ab755ec7", "pdf_sha256": "2a2c7eb88dd26a1ac3c940ffc97c45fee2d222a8b32772fe21cba3c0a96f1025"}, "red": [296, 0], "blank": [], "merges": 57, "small": [], "editable": 26}

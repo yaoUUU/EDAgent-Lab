@@ -1,0 +1,354 @@
+{
+  "sha256": "a6bfc5df665f54ca5d351918b05a2f49073bdac5f68e3c2d7602dbe466e6b633",
+  "sheets": {
+    "表6.4.4": {
+      "step": 0.75,
+      "tolerance": 0.8,
+      "budgets": [
+        150.65
+      ],
+      "fields": [
+        {
+          "ref": "D3",
+          "role": "单位(子单位)工程名称",
+          "sample": "江南创新产业园二期工程",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "D4",
+          "role": "施工单位",
+          "sample": "浙江示例建设工程集团有限公司",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "D5",
+          "role": "分包单位",
+          "sample": "浙江示例岩土工程有限公司",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "D6",
+          "role": "施工依据",
+          "sample": "施工方案示例（2026-12）",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "E20",
+          "role": "施工检查结论和签字",
+          "sample": "模拟自检，所列记录齐备。\n专业工长或施工员： 李工\n项目专业质量检查员： 赵工",
+          "target": 47,
+          "priority": 0,
+          "existing": "专业工长或施工员：\n项目专业质量检查员："
+        },
+        {
+          "ref": "E21",
+          "role": "日期",
+          "sample": "2026年12月18日",
+          "target": 18,
+          "priority": 0,
+          "existing": "年    月    日"
+        },
+        {
+          "ref": "E22",
+          "role": "监理验收结论和签字",
+          "sample": "模拟复核，记录齐备。\n专业监理工程师或建设单位专业工程师： 周工",
+          "target": 37,
+          "priority": 0,
+          "existing": "专业监理工程师或建设单位专业工程师："
+        },
+        {
+          "ref": "E23",
+          "role": "日期",
+          "sample": "2026年12月18日",
+          "target": 18,
+          "priority": 0,
+          "existing": "年    月    日"
+        },
+        {
+          "ref": "J3",
+          "role": "分部(子分部)工程名称",
+          "sample": "地基与基础",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "J4",
+          "role": "项目负责人",
+          "sample": "陈工",
+          "target": 18,
+          "priority": 1
+        },
+        {
+          "ref": "J5",
+          "role": "分包单位项目负责人",
+          "sample": "王工",
+          "target": 18,
+          "priority": 1
+        },
+        {
+          "ref": "J6",
+          "role": "验收依据",
+          "sample": "DB33/T 1197-2020",
+          "target": 18,
+          "priority": 1
+        },
+        {
+          "ref": "I8",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "I9",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "I10",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "I11",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "I12",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "I13",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "I14",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "I15",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "I16",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "I17",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "I18",
+          "role": "抽样数量",
+          "sample": "3/3",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "K8",
+          "role": "检查记录",
+          "sample": "实测+4mm\n复测+3mm",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "K9",
+          "role": "检查记录",
+          "sample": "实测+4mm\n复测+3mm",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "K10",
+          "role": "检查记录",
+          "sample": "实测+4mm\n复测+3mm",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "K11",
+          "role": "检查记录",
+          "sample": "实测+4mm\n复测+3mm",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "K12",
+          "role": "检查记录",
+          "sample": "现场复核\n见试填记录",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "K13",
+          "role": "检查记录",
+          "sample": "现场复核\n见试填记录",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "K14",
+          "role": "检查记录",
+          "sample": "现场复核\n见试填记录",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "K15",
+          "role": "检查记录",
+          "sample": "实测+4mm\n复测+3mm",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "K16",
+          "role": "检查记录",
+          "sample": "实测96%\n已复测",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "K17",
+          "role": "检查记录",
+          "sample": "实测+4mm\n复测+3mm",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "K18",
+          "role": "检查记录",
+          "sample": "实测96%\n已复测",
+          "target": 30,
+          "priority": 2
+        },
+        {
+          "ref": "N3",
+          "role": "分项工程名称",
+          "sample": "样板区地基处理",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "N4",
+          "role": "检验批容量",
+          "sample": "24处",
+          "target": 18,
+          "priority": 1
+        },
+        {
+          "ref": "N5",
+          "role": "检验批部位",
+          "sample": "北区 A-1～A-3 轴",
+          "target": 30,
+          "priority": 1
+        },
+        {
+          "ref": "M8",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "M9",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "M10",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "M11",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "M12",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "M13",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "M14",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "M15",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "M16",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "M17",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        },
+        {
+          "ref": "M18",
+          "role": "检查结果",
+          "sample": "符合",
+          "target": 18,
+          "priority": 2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "D:\CodeSoft\EDAgent-Lab\experiments\EXP-002-DB33-1197\scripts\model.py", line 66, in run
+    parts=[part(g,i,stage=='improved') for i in range(len(g['parts']))]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CodeSoft\EDAgent-Lab\experiments\EXP-002-DB33-1197\scripts\model.py", line 24, in part
+    if fix:cells,x=repair(cells,cs,x,y,r,b);ls=notes(ls)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CodeSoft\EDAgent-Lab\experiments\EXP-002-DB33-1197\scripts/improve.py", line 10, in repair
+    assert ''.join(c[3] for c in chars)=='加强层宽度'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+14 [['10.3.5', '']]
+Traceback (most recent call last):
+  File "D:\CodeSoft\EDAgent-Lab\experiments\EXP-002-DB33-1197\scripts/improve.py", line 78, in <module>
+    assert set(read('improved/model.json'))==set(keys)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit=1

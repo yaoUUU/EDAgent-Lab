@@ -1,0 +1,24 @@
+{
+  "sha256": "41f583516757f5fa5e46698d3ed66a0312ec5757ec968641f7e205ed7a9be535",
+  "sheets": [
+    {
+      "name": "表5.0.6",
+      "samples": {
+        "C3": "滨江科创园一期综合楼"
+      },
+      "fields": [
+        {
+          "ref": "C3",
+          "role": "单位(子单位)工程名称",
+          "start": 3,
+          "end": 3,
+          "old": 24.4,
+          "target": 27,
+          "new": 24.4,
+          "review": true
+        }
+      ],
+      "changes": {}
+    }
+  ]
+}

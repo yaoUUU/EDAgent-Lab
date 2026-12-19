@@ -1,0 +1,31 @@
+Inspect result written to file: baseline/base/4.4.5.xlsx.inspect.ndjson
+4.4.5 {"kind":"sheet","id":"ws/2gqz1o","name":"表4.4.5","index":0,"range":"A1:K16","address":"A1:K16"}
+Inspect result written to file: baseline/base/4.8.5.xlsx.inspect.ndjson
+4.8.5 {"kind":"sheet","id":"ws/bmmmx9","name":"表4.8.5","index":0,"range":"A1:L22","address":"A1:L22"}
+Inspect result written to file: baseline/base/4.12.5.xlsx.inspect.ndjson
+4.12.5 {"kind":"sheet","id":"ws/e0ncok","name":"表4.12.5","index":0,"range":"A1:M24","address":"A1:M24"}
+Inspect result written to file: baseline/base/5.2.4-1.xlsx.inspect.ndjson
+5.2.4-1 {"kind":"sheet","id":"ws/05kzbf","name":"表5.2.4-1","index":0,"range":"A1:N29","address":"A1:N29"}
+Inspect result written to file: baseline/base/5.10.5.xlsx.inspect.ndjson
+5.10.5 {"kind":"sheet","id":"ws/o3aw6z","name":"表5.10.5","index":0,"range":"A1:O36","address":"A1:O36"}
+Inspect result written to file: baseline/base/6.3.5-4.xlsx.inspect.ndjson
+6.3.5-4 {"kind":"sheet","id":"ws/odjw5j","name":"表6.3.5-4","index":0,"range":"A1:L19","address":"A1:L19"}
+Inspect result written to file: baseline/base/6.4.4.xlsx.inspect.ndjson
+6.4.4 {"kind":"sheet","id":"ws/a6orl2","name":"表6.4.4","index":0,"range":"A1:L21","address":"A1:L21"}
+Inspect result written to file: baseline/base/7.3.4-.2.xlsx.inspect.ndjson
+7.3.4-.2 {"kind":"sheet","id":"ws/qybk0a","name":"表7.3.4-.2","index":0,"range":"A1:L21","address":"A1:L21"}
+Inspect result written to file: baseline/base/7.7.7-1.xlsx.inspect.ndjson
+7.7.7-1 {"kind":"sheet","id":"ws/yxd9yt","name":"表7.7.7-1","index":0,"range":"A1:O22","address":"A1:O22"}
+Inspect result written to file: baseline/base/7.10.7-2.xlsx.inspect.ndjson
+7.10.7-2 {"kind":"sheet","id":"ws/iyljm9","name":"表7.10.7-2","index":0,"range":"A1:L14","address":"A1:L14"}
+Inspect result written to file: baseline/base/8.2.16-5.xlsx.inspect.ndjson
+8.2.16-5 {"kind":"sheet","id":"ws/ml92pi","name":"表8.2.16-5","index":0,"range":"A1:L12","address":"A1:L12"}
+Inspect result written to file: baseline/base/8.3.10.xlsx.inspect.ndjson
+8.3.10 {"kind":"sheet","id":"ws/kspjaz","name":"表8.3.10","index":0,"range":"A1:L14","address":"A1:L14"}
+Inspect result written to file: baseline/base/9.3.6-1.xlsx.inspect.ndjson
+9.3.6-1 {"kind":"sheet","id":"ws/flo452","name":"表9.3.6-1","index":0,"range":"A1:L14","address":"A1:L14"}
+Inspect result written to file: baseline/base/9.5.5-2.xlsx.inspect.ndjson
+9.5.5-2 {"kind":"sheet","id":"ws/c2t7bi","name":"表9.5.5-2","index":0,"range":"A1:M19","address":"A1:M19"}
+Inspect result written to file: baseline/base/10.3.5.xlsx.inspect.ndjson
+10.3.5 {"kind":"sheet","id":"ws/3qtfmz","name":"表10.3.5","index":0,"range":"A1:M24","address":"A1:M24"}
+exit=0

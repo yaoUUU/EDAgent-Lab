@@ -1,0 +1,172 @@
+{
+  "renderer": "Excel COM",
+  "version": "16.0",
+  "printer": "Microsoft Print to PDF 在 Ne01:",
+  "files": [
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\10.3.5.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\10.3.5.pdf",
+      "sheets": [
+        {
+          "name": "表10.3.5",
+          "zoom": 98,
+          "area": "$A$1:$N$26"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\4.12.5.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\4.12.5.pdf",
+      "sheets": [
+        {
+          "name": "表4.12.5",
+          "zoom": 98,
+          "area": "$A$1:$M$26"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\4.4.5.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\4.4.5.pdf",
+      "sheets": [
+        {
+          "name": "表4.4.5",
+          "zoom": 98,
+          "area": "$A$1:$M$18"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\4.8.5.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\4.8.5.pdf",
+      "sheets": [
+        {
+          "name": "表4.8.5",
+          "zoom": 98,
+          "area": "$A$1:$N$24"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\5.10.5.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\5.10.5.pdf",
+      "sheets": [
+        {
+          "name": "表5.10.5",
+          "zoom": 98,
+          "area": "$A$1:$Q$38"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\5.2.4-1.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\5.2.4-1.pdf",
+      "sheets": [
+        {
+          "name": "表5.2.4-1",
+          "zoom": 98,
+          "area": "$A$1:$P$31"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\6.3.5-4.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\6.3.5-4.pdf",
+      "sheets": [
+        {
+          "name": "表6.3.5-4",
+          "zoom": 98,
+          "area": "$A$1:$N$21"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\6.4.4.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\6.4.4.pdf",
+      "sheets": [
+        {
+          "name": "表6.4.4",
+          "zoom": 98,
+          "area": "$A$1:$N$23"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\7.10.7-2.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\7.10.7-2.pdf",
+      "sheets": [
+        {
+          "name": "表7.10.7-2",
+          "zoom": 98,
+          "area": "$A$1:$N$16"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\7.3.4-.2.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\7.3.4-.2.pdf",
+      "sheets": [
+        {
+          "name": "表7.3.4-.2",
+          "zoom": 98,
+          "area": "$A$1:$N$23"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\7.7.7-1.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\7.7.7-1.pdf",
+      "sheets": [
+        {
+          "name": "表7.7.7-1",
+          "zoom": 98,
+          "area": "$A$1:$Q$24"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\8.2.16-5.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\8.2.16-5.pdf",
+      "sheets": [
+        {
+          "name": "表8.2.16-5",
+          "zoom": 98,
+          "area": "$A$1:$N$14"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\8.3.10.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\8.3.10.pdf",
+      "sheets": [
+        {
+          "name": "表8.3.10",
+          "zoom": 98,
+          "area": "$A$1:$N$16"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\9.3.6-1.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\9.3.6-1.pdf",
+      "sheets": [
+        {
+          "name": "表9.3.6-1",
+          "zoom": 98,
+          "area": "$A$1:$M$16"
+        }
+      ]
+    },
+    {
+      "xlsx": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\9.5.5-2.xlsx",
+      "pdf": "D:\\CodeSoft\\EDAgent-Lab\\experiments\\EXP-002-DB33-1197\\EXP-002.4\\checks\\accepted-0023-reprint\\9.5.5-2.pdf",
+      "sheets": [
+        {
+          "name": "表9.5.5-2",
+          "zoom": 98,
+          "area": "$A$1:$N$21"
+        }
+      ]
+    }
+  ]
+}
